@@ -1,0 +1,13 @@
+{
+  "project": "busvas-piloto-tfm",
+  "url": "https://busvas-piloto-tfm.vercel.app/",
+  "deployment_url": "https://busvas-piloto-5c4owziuc-protactive.vercel.app/",
+  "dashboard": "https://vercel.com/protactive/busvas-piloto-tfm",
+  "method": "Vercel Drop desde sesión existente del panel web",
+  "source_commit": "2f38377a9797da4a8bef4cfdfbcb41c30ac6f8e0",
+  "bundle_sha256": "e9693c1e95342b81fb515db0d718e65ad26f8933a419351b2dc59a08eb57bea9",
+  "client_date": "2026-12-04",
+  "verified_at_utc": "2026-12-04T19:12:53.195094+00:00",
+  "verified_http_and_runtime": true,
+  "github_auto_deploy_connected": false
+}

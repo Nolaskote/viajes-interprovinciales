@@ -8,7 +8,8 @@
     "test:browser": "node tests/test_browser.cjs",
     "test:territory": "node tests/territory_test.cjs",
     "test:extended": "node tests/extended_browser.cjs",
-    "audit:mobile": "node tests/lighthouse.mjs"
+    "audit:mobile": "node tests/lighthouse.mjs",
+    "test:public": "node tests/public_smoke.cjs"
   },
   "devDependencies": {
     "playwright": "1.62.1",

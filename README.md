@@ -49,3 +49,12 @@ Sitio web de viajes interprovinciales, preparado para subir archivos y desplegar
 ## Contrato HTTP en Postman
 
 La colección `tests/Busvas.postman_collection.json` contiene cuatro peticiones y ocho aserciones. Se puede importar en Postman o ejecutar con `npx newman run tests/Busvas.postman_collection.json`. El registro ejecutado está en `docs/evidence/postman_newman.json`.
+
+
+## Piloto desplegado
+
+URL: https://busvas-piloto-tfm.vercel.app/
+
+El 4 de diciembre de 2026 se desplegó el código de `2f38377` mediante Vercel Drop. El paquete incluyó únicamente archivos estáticos de la aplicación, sin las dependencias de desarrollo, la tesis ni los datos de participantes. `docs/evidence/vercel_deployment.json` conserva la versión y la huella del ZIP. La publicación por carga directa todavía no está enlazada a un despliegue automático desde GitHub.
+
+`npm run test:public` comprueba la publicación: respuestas HTTP, identidad de recursos con el código local, consulta Riobamba–Quito, variante Sto. Domingo–Riobamba, consulta sin resultados, recarga e historial. Se ejecuta con Edge de escritorio y viewport móvil; la prueba de Android real se registra por separado.

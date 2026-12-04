@@ -1,0 +1,42 @@
+{
+  "url": "https://busvas-piloto-tfm.vercel.app",
+  "date": "2026-12-04T19:12:53.736Z",
+  "method": "Playwright con Edge de escritorio y viewport móvil; no sustituye Android real",
+  "sourceCommit": "2f38377a9797da4a8bef4cfdfbcb41c30ac6f8e0",
+  "http": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 29639
+    },
+    {
+      "path": "/js/core/route-domain.js",
+      "status": 200,
+      "bytes": 3492
+    },
+    {
+      "path": "/js/features/pilot.js",
+      "status": 200,
+      "bytes": 13405
+    },
+    {
+      "path": "/data/provenance.json",
+      "status": 200,
+      "bytes": 17519
+    }
+  ],
+  "checks": {
+    "riobambaQuito": 6,
+    "publicQueryURL": "https://busvas-piloto-tfm.vercel.app/#consulta?origen=Riobamba&destino=Quito",
+    "reload": 6,
+    "width": {
+      "viewport": 390,
+      "document": 390
+    },
+    "santoDomingoVariant": 1,
+    "empty": true,
+    "back": "Sto. Domingo → Riobamba"
+  },
+  "errors": [],
+  "passed": true
+}
