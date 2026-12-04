@@ -1,0 +1,71 @@
+{
+  "device": "REDMI 15C",
+  "android": "16",
+  "chrome": "158.0.8127.107",
+  "method": "Acciones manuales del usuario y capturas de solo lectura por USB",
+  "updated_at_utc": "2026-12-04T21:11:42.680709+00:00",
+  "public_version_during_guided_tests": "20261204-android1",
+  "cases": [
+    {
+      "id": "A01",
+      "estado": "Corregido y comprobado en ensayo automatizado público",
+      "observacion": "El inicio de Chrome permitió detectar instalación sobre los botones de cookies. El commit 8a6c4cf espera la elección de cookies y oculta la instalación en resultados. La comprobación pública automatizada pasó; el caso con consentimiento nuevo no se repitió físicamente."
+    },
+    {
+      "id": "A02",
+      "estado": "Superado para la vista observada",
+      "observacion": "Resultado Riobamba–Quito con terminal de salida, hora, etiqueta referencial y bloque de procedencia. La captura no contabiliza todas las alternativas."
+    },
+    {
+      "id": "A03",
+      "estado": "Superado para entrada parcial observada",
+      "observacion": "La consulta visible «Santo → Riobamba» devuelve una alternativa cuyo terminal es Santo Domingo. La prueba literal de «Sto. Domingo» se mantiene en las pruebas automatizadas; no se atribuye a esta captura."
+    },
+    {
+      "id": "A04",
+      "estado": "Superado",
+      "observacion": "La búsqueda Riobamba → Ciudad inexistente presenta «No encontramos esa ruta», conserva los términos y ofrece cambiar, editar, reintentar o explorar provincias."
+    },
+    {
+      "id": "A05",
+      "estado": "Superado en secuencia controlada",
+      "observacion": "Desde el resultado Riobamba–Quito el usuario pulsa Explorar provincias y realiza una vez el gesto Atrás de Android. Declara «Riobamba -> Quito» y la captura confirma Alternativas de viaje, ese trayecto, terminal y programación visibles."
+    },
+    {
+      "id": "A06",
+      "estado": "Superado tras la corrección",
+      "observacion": "El usuario confirma recarga en Chrome. La captura muestra Alternativas de viaje, Riobamba → Quito, terminal y horas, sin formulario superpuesto ni control flotante de instalación sobre los resultados."
+    },
+    {
+      "id": "A07",
+      "estado": "Superado",
+      "observacion": "El usuario guarda una ruta Riobamba–Quito a las 16:00, recarga Chrome y confirma su permanencia. Las capturas muestran el panel Rutas guardadas antes y después de recargar, con el trayecto y la siguiente salida."
+    },
+    {
+      "id": "A08",
+      "estado": "Superado con intervención manual del usuario",
+      "observacion": "El usuario confirma el selector nativo y la opción Copiar enlace desde Rutas guardadas. Copia el enlace y lo abre en una pestaña nueva de Chrome. La captura confirma Riobamba–Quito en la nueva pestaña; no se envía el contenido a contactos ni se captura el selector."
+    },
+    {
+      "id": "A09",
+      "estado": "Recorrido superado; incidencia visual detectada",
+      "observacion": "El usuario navega por Chimborazo y el terminal de Riobamba; la captura muestra cooperativas y horarios. El botón flotante de instalación ocupa parte de la barra inferior. El commit 77aa222 limita la invitación a Inicio; ensayo automatizado local superado."
+    },
+    {
+      "id": "A10",
+      "estado": "Rotación superada; distribución ajustada en código",
+      "observacion": "El usuario confirma rotación y lectura con sensación de contenido muy junto. La captura horizontal confirma orientación 1600 × 720 y poco espacio útil bajo cabecera, publicidad y barras. El commit 5de3fa7 pasa esas barras al flujo de desplazamiento y oculta el anuncio en ventanas horizontales de hasta 500 CSS px de altura; ensayo automatizado local superado."
+    },
+    {
+      "id": "A11",
+      "estado": "Superado para contenido previamente cargado",
+      "observacion": "El usuario declara desactivar Wi-Fi y datos móviles y recargar Chrome. La captura muestra «Sin conexión a Internet», los horarios de Riobamba y la ruta guardada. Se confirma disponibilidad del contenido en caché observado, sin generalizar a datos no visitados."
+    }
+  ],
+  "local_evidence": "Las imágenes originales y sus recibos SHA-256 se conservan fuera del repositorio público en el material académico.",
+  "fix_commits": [
+    "8a6c4cf",
+    "77aa222",
+    "5de3fa7"
+  ]
+}
