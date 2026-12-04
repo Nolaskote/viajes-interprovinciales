@@ -58,3 +58,10 @@ URL: https://busvas-piloto-tfm.vercel.app/
 El 4 de diciembre de 2026 se desplegó el código de `2f38377` mediante Vercel Drop. El paquete incluyó únicamente archivos estáticos de la aplicación, sin las dependencias de desarrollo, la tesis ni los datos de participantes. `docs/evidence/vercel_deployment.json` conserva la versión y la huella del ZIP. La publicación por carga directa todavía no está enlazada a un despliegue automático desde GitHub.
 
 `npm run test:public` comprueba la publicación: respuestas HTTP, identidad de recursos con el código local, consulta Riobamba–Quito, variante Sto. Domingo–Riobamba, consulta sin resultados, recarga e historial. Se ejecuta con Edge de escritorio y viewport móvil; la prueba de Android real se registra por separado.
+
+
+## Ajustes durante la prueba en Android
+
+La observación de Chrome en un REDMI 15C con Android 16 permitió detectar que la invitación de instalación cubría los controles del aviso de cookies. La instalación ahora espera a la elección de cookies y sus controles flotantes se ocultan en la vista de consulta. El enlace y la recarga también cuentan con una protección para evitar que el formulario de bienvenida se abra al recuperar el contexto, incluso si el módulo de restauración llega más tarde.
+
+Las pruebas `npm run test:pwa-overlap` y `npm run test:route-restore` conservan los casos de regresión. La primera inyecta el evento de disponibilidad de instalación y la segunda comprueba el enlace, la recarga y una inicialización con el restaurador retenido. Los informes anteriores y posteriores están en `docs/evidence/android_components`. La versión `20261204-android1` se publica en el mismo proyecto Vercel y supera las tres comprobaciones de la URL pública. Las capturas originales del teléfono y la recogida manual se conservan localmente en el material académico; no forman parte del repositorio público.
