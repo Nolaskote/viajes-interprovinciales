@@ -1,0 +1,80 @@
+{
+  "observed_at_utc": "2026-12-04T21:34:34.513514+00:00",
+  "project": "https://github.com/users/Nolaskote/projects/1",
+  "items": [
+    {
+      "id": "R01",
+      "status": "Done",
+      "commit": "https://github.com/Nolaskote/viajes-interprovinciales/commit/5573dfd",
+      "url": "https://github.com/Nolaskote/viajes-interprovinciales/issues/1"
+    },
+    {
+      "id": "R02",
+      "status": "Done",
+      "commit": "https://github.com/Nolaskote/viajes-interprovinciales/commit/5573dfd",
+      "url": "https://github.com/Nolaskote/viajes-interprovinciales/issues/2"
+    },
+    {
+      "id": "R03",
+      "status": "Done",
+      "commit": "https://github.com/Nolaskote/viajes-interprovinciales/commit/5573dfd",
+      "url": "https://github.com/Nolaskote/viajes-interprovinciales/issues/3"
+    },
+    {
+      "id": "R04",
+      "status": "Done",
+      "commit": "https://github.com/Nolaskote/viajes-interprovinciales/commit/5573dfd",
+      "url": "https://github.com/Nolaskote/viajes-interprovinciales/issues/4"
+    },
+    {
+      "id": "R05",
+      "status": "Done",
+      "commit": "https://github.com/Nolaskote/viajes-interprovinciales/commit/5573dfd",
+      "url": "https://github.com/Nolaskote/viajes-interprovinciales/issues/5"
+    },
+    {
+      "id": "R06",
+      "status": "Done",
+      "commit": "https://github.com/Nolaskote/viajes-interprovinciales/commit/5573dfd",
+      "url": "https://github.com/Nolaskote/viajes-interprovinciales/issues/6"
+    },
+    {
+      "id": "R07",
+      "status": "Done",
+      "commit": "https://github.com/Nolaskote/viajes-interprovinciales/commit/5573dfd",
+      "url": "https://github.com/Nolaskote/viajes-interprovinciales/issues/7"
+    },
+    {
+      "id": "R08",
+      "status": "Done",
+      "commit": "https://github.com/Nolaskote/viajes-interprovinciales/commit/5573dfd",
+      "url": "https://github.com/Nolaskote/viajes-interprovinciales/issues/8"
+    },
+    {
+      "id": "R09",
+      "status": "Done",
+      "commit": "https://github.com/Nolaskote/viajes-interprovinciales/commit/5573dfd",
+      "url": "https://github.com/Nolaskote/viajes-interprovinciales/issues/9"
+    },
+    {
+      "id": "R10",
+      "status": "In Progress",
+      "commit": "https://github.com/Nolaskote/viajes-interprovinciales/commit/5573dfd",
+      "url": "https://github.com/Nolaskote/viajes-interprovinciales/issues/10"
+    },
+    {
+      "id": "R11",
+      "status": "Done",
+      "commit": "https://github.com/Nolaskote/viajes-interprovinciales/commit/5573dfd",
+      "url": "https://github.com/Nolaskote/viajes-interprovinciales/issues/11"
+    },
+    {
+      "id": "R12",
+      "status": "Done",
+      "commit": "https://github.com/Nolaskote/viajes-interprovinciales/commit/0e65609",
+      "url": "https://github.com/Nolaskote/viajes-interprovinciales/issues/12"
+    }
+  ],
+  "acceptance_scope_R12": "Accesibilidad básica de los componentes mejorados y recorrido funcional en Android; no equivale a una auditoría integral WCAG.",
+  "remaining_R10": "Completar contraste externo de las salidas del piloto; el modelo y la consulta de procedencia ya están implementados."
+}
