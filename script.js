@@ -21,15 +21,13 @@ function renderRoutes(rutas, nombreCoop, nombreTerminal) {
                     data-origen="${escapeHtml(nombreTerminal || '')}"
                     data-destino="${escapeHtml(ruta.destino || '')}"
                     data-hora="${escapeHtml(hora || '')}"
-                    data-precio="${escapeHtml((ruta.costo || '').toString())}"
+                    data-precio=""
                 >${escapeHtml(hora)}</span>`;
             });
             html += `</div>`;
         }
-        if (ruta.costo) {
-            html += `<div class="route-price">$${escapeHtml(ruta.costo.toString())}</div>`;
-        }
-        html += `</div>`;
+
+        html += `<button type="button" class="route-source-button" data-source-origin="${escapeHtml(nombreTerminal || '')}" data-source-destination="${escapeHtml(ruta.destino || '')}">Consultar fuente y fecha</button></div>`;
     });
     return html;
 }
@@ -560,6 +558,7 @@ window.renderRoutes = renderRoutes;
             return;
         }
         appData.currentProvince = provinciaObj;
+        appData.currentTerminal = null;
         if (DOM.currentProvinceName) DOM.currentProvinceName.textContent = provinciaObj.nombre;
         if (DOM.btnProvince) { DOM.btnProvince.textContent = provinciaObj.nombre; DOM.btnProvince.disabled = false; }
         if (DOM.btnTerminal) { DOM.btnTerminal.disabled = true; DOM.btnTerminal.textContent = 'Terminal'; }
@@ -602,6 +601,7 @@ window.renderRoutes = renderRoutes;
         try { window.renderSidebarVlog && window.renderSidebarVlog(); } catch (e) { }
         showSection('terminal');
         // pushHistory('terminal'); // Centralized in showSection
+        window.dispatchEvent(new CustomEvent('busvas:territory',{detail:{level:'province'}}));
     }
     window.selectProvince = selectProvince;
 
@@ -661,14 +661,6 @@ window.renderRoutes = renderRoutes;
                     <p class="card-meta">${escapeHtml(terminal.ciudad || '')}</p>
                 </div>
             `;
-            el.addEventListener('click', () => {
-            preloadTerminalImagesForProvince(provinciaObj);
-            if (typeof window.sincronizarSeleccionProvincia === 'function') {
-                try { window.sincronizarSeleccionProvincia(provinciaObj.id); } catch (e) { }
-            }
-                playSound('pum');
-                selectTerminal(terminal);
-            });
             grid.appendChild(el);
         });
         // Animación shake/titilado para captar atención, repite cada 3 segundos
@@ -707,13 +699,6 @@ window.renderRoutes = renderRoutes;
     function selectTerminal(t) {
         if (!t) return;
         appData.currentTerminal = t;
-        if (typeof t.cooperativas === 'undefined') {
-            alert('La terminal seleccionada no tiene la propiedad cooperativas. Revisa data.json');
-        } else if (!Array.isArray(t.cooperativas)) {
-            alert('La propiedad cooperativas de la terminal no es un array. Revisa data.json');
-        } else if (t.cooperativas.length === 0) {
-            alert('La terminal seleccionada no tiene cooperativas asociadas.');
-        }
         // Solo el nombre, sin "Terminal"
         if (DOM.currentTerminalName) DOM.currentTerminalName.textContent = t.nombre;
         if (DOM.btnTerminal) { DOM.btnTerminal.textContent = t.nombre; DOM.btnTerminal.disabled = false; }
@@ -736,7 +721,9 @@ window.renderRoutes = renderRoutes;
         scheduleAdsRender();
         showSection('cooperative');
         // pushHistory('cooperative'); // Centralized in showSection
+        window.dispatchEvent(new CustomEvent('busvas:territory',{detail:{level:'terminal'}}));
     }
+    window.selectTerminal = selectTerminal;
 
     // ========== RENDER: COOPERATIVAS ==========
     function renderCooperatives() {
@@ -776,13 +763,7 @@ window.renderRoutes = renderRoutes;
             const logoId = coop.id || 'default';
             const logoSrc = getVersionedLocalUrl(`/img/coop/${logoId}.png`);
             const coopFallbackSrc = getVersionedLocalUrl('/img/coop/default.png');
-            const isVerificado = (mergedCoop.verificado || '').toLowerCase() === 'si';
-            const verificadoHTML = isVerificado
-                ? `<span class="verificado-badge">
-                        <i class="fas fa-circle-check verificado-icon" title="Cooperativa verificada"></i>
-                        <span class="verificado-text">horarios verificados</span>
-                   </span>`
-                : '';
+            const verificadoHTML = '<span class="route-reference-label">Horario referencial — confirme en el terminal</span>';
             const hasUbicacion = mergedCoop.ubicacion && mergedCoop.ubicacion.trim() !== '';
             const isOutsideTerminalCoop = isOutsideTerminalWarningCoop(mergedCoop);
             const card = document.createElement('div');
@@ -801,7 +782,7 @@ window.renderRoutes = renderRoutes;
                             ${hasUbicacion ? `<button class="location-btn${isOutsideTerminalCoop ? ' location-btn--outside-terminal' : ''}" type="button" data-ubicacion="${escapeHtml(mergedCoop.ubicacion)}" ${idx === 0 ? '' : 'style=\"display:none;\"'} title="${isOutsideTerminalCoop ? 'Cooperativa ubicada afuera del terminal' : 'Ver ubicación en el mapa'}">
                                 ${isOutsideTerminalCoop ? renderOutsideTerminalBadge() : '<i class="fas fa-map-marker-alt location-icon"></i>'}
                             </button>` : ''}
-                            <button class="info-btn" type="button" ${idx === 0 ? '' : 'style=\"display:none;\"'}>
+                            <button class="info-btn" type="button" aria-expanded="false" aria-label="Información y contactos de ${escapeHtml(mergedCoop.nombre || 'la cooperativa')}" ${idx === 0 ? '' : 'style=\"display:none;\"'}>
                                 <i class="fas fa-info-circle info-icon"></i>
                             </button>
                         </div>
@@ -920,8 +901,11 @@ window.renderRoutes = renderRoutes;
                 const card = e.target.closest('.card--terminal[data-terminal-id]');
                 if (!card) return;
                 const id = card.dataset.terminalId;
-                const term = appData.currentProvince?.terminales?.find(t => String(t.id) === String(id));
+                const province = appData.currentProvince;
+                const term = province?.terminales?.find(t => String(t.id) === String(id));
                 if (!term) return;
+                preloadTerminalImagesForProvince(province);
+                if(typeof window.sincronizarSeleccionProvincia==='function')window.sincronizarSeleccionProvincia(province.id);
                 playSound('pum');
                 selectTerminal(term);
             });
@@ -1000,6 +984,7 @@ window.renderRoutes = renderRoutes;
                     // Cierra info-modal si se cierra el acordeón
                     if (isOpen && infoContainer) {
                         infoContainer.classList.remove('active');
+                        if (infoBtn) infoBtn.setAttribute('aria-expanded','false');
                     }
                     // Sonido acordeón
                     playSound(!isOpen ? 'tac' : 'tic');
@@ -1062,6 +1047,7 @@ window.renderRoutes = renderRoutes;
                 }
                 if (!anyClosed && infoContainer) {
                     infoContainer.classList.remove('active');
+                        if (infoBtn) infoBtn.setAttribute('aria-expanded','false');
                 }
             });
             updateToggleButtonState();
@@ -1140,6 +1126,9 @@ window.renderRoutes = renderRoutes;
                         window.showFavoritesModal();
                     }
                 };
+                el.setAttribute('role','button');el.tabIndex=0;
+                el.setAttribute('aria-label','Guardar salida de '+(el.dataset.origen||'')+' a '+(el.dataset.destino||'')+' a las '+(el.dataset.hora||el.textContent));
+                el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();handler();}};
                 el.addEventListener('click', handler);
                 el._timeHandler = handler;
             });
@@ -1931,13 +1920,12 @@ function bootWrapper() {
                 window.loadBusvasFeature('search').catch(() => { });
             }
             schedulePostRenderStartup();
+            window.dispatchEvent(new Event('busvas:ready'));
             if (!appData.provincias.length) {
-                if (DOM.provinceGrid) DOM.provinceGrid.innerHTML = '<div class="error">No se cargaron provincias. Revisa la consola y la estructura de data.json.</div>';
-                document.body.insertAdjacentHTML('afterbegin', '<div style="background:#fff;color:#b00;padding:2em;text-align:center;font-size:1.3em;z-index:9999;position:fixed;top:0;left:0;width:100vw;">ERROR: No se cargaron provincias. Revisa la consola y la estructura de data.json.</div>');
-                console.error('ERROR: appData.provincias está vacío tras boot. Revisa data.json y la inicialización.');
+                if (DOM.provinceGrid) DOM.provinceGrid.innerHTML = '<div class="pilot-state" role="alert"><p>No pudimos cargar los terminales. Vuelva a intentarlo.</p><button type="button" onclick="location.reload()">Reintentar</button></div>';
             }
         } catch (err) {
-            document.body.insertAdjacentHTML('afterbegin', '<div style="background:#fff;color:#b00;padding:2em;text-align:center;font-size:1.3em;z-index:9999;position:fixed;top:0;left:0;width:100vw;">ERROR FATAL: No se pudo inicializar la app. Revisa la consola y los archivos de datos.</div>');
+            if (DOM.provinceGrid) DOM.provinceGrid.innerHTML = '<div class="pilot-state" role="alert"><p>No pudimos cargar las rutas. Compruebe su conexión y vuelva a intentarlo.</p><button type="button" onclick="location.reload()">Reintentar</button></div>';
             console.error('ERROR FATAL en boot:', err);
         }
     })();
@@ -1983,6 +1971,7 @@ if (document.readyState === 'loading') {
                     const infoContainer = btn.closest('.cooperative-card').querySelector('.info-container');
                     if (infoContainer) {
                         infoContainer.classList.toggle('active');
+                        btn.setAttribute('aria-expanded',String(infoContainer.classList.contains('active')));
                     }
                 });
             });
@@ -2006,6 +1995,9 @@ if (document.readyState === 'loading') {
         function attachLinkEvents(container) {
             if (!container) return;
             container.querySelectorAll('.safe-link').forEach(link => {
+                const targetUrl=link.dataset.url || '';
+                if (/^(https?:|tel:|mailto:)/i.test(targetUrl)) link.href=targetUrl;
+                if (!link.textContent.trim()) link.setAttribute('aria-label',link.title || 'Canal oficial');
                 link.addEventListener('click', (e) => {
                     e.preventDefault();
                     e.stopPropagation();

@@ -1,0 +1,15 @@
+{
+  "browser": "158.0.4370.45",
+  "checks": {
+    "keyboardProvince": "http://127.0.0.1:8767/#territorio?provincia=p-chimborazo",
+    "keyboardTerminal": "http://127.0.0.1:8767/#territorio?provincia=p-chimborazo&terminal=t-riobamba",
+    "reloadTerminal": "Riobamba",
+    "backProvince": "Chimborazo",
+    "sourceAccess": "Riobamba → Santo Domingo"
+  },
+  "errors": [
+    "ReferenceError: provinciaObj is not defined",
+    "ReferenceError: provinciaObj is not defined"
+  ],
+  "passed": false
+}

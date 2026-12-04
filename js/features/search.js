@@ -173,8 +173,13 @@ function initBusvasSearch() {
     window.addEventListener('scroll', rejigger, { passive: true });
 
     // Modal open/close
+    let modalReturnFocus, inerted = [];
     function openModal() {
         if (isSearchProcessing) return;
+        modalReturnFocus = document.activeElement;
+        modal?.setAttribute('role','dialog');modal?.setAttribute('aria-modal','true');modal?.setAttribute('aria-label','Buscar ruta');
+        inerted = [...document.body.children].filter(n=>n!==modal&&n!==modalOverlay&&!n.inert&&n.tagName!=='SCRIPT');
+        inerted.forEach(n=>n.inert=true);
         modal && modal.classList.add('active');
         modalOverlay && modalOverlay.classList.add('active');
         originInput.value = '';
@@ -192,6 +197,8 @@ function initBusvasSearch() {
         modalOverlay && modalOverlay.classList.remove('active');
         hideSuggestionList(originList);
         hideSuggestionList(destList);
+        inerted.forEach(n=>n.inert=false);inerted=[];
+        modalReturnFocus?.focus?.();
         // No restaurar viajero-section aquí, showSection lo manejará
     }
     function getAutoOpenCount() {
@@ -226,7 +233,15 @@ function initBusvasSearch() {
     modalClose && modalClose.addEventListener('click', closeModal);
     modalOverlay && modalOverlay.addEventListener('click', closeModal);
 
-    if (shouldAutoOpenOnFirstVisit()) {
+    modal?.addEventListener('keydown',event=>{
+        if(event.key==='Escape'){event.preventDefault();closeModal();return;}
+        if(event.key!=='Tab')return;
+        const controls=[...modal.querySelectorAll('button,input,a[href],[tabindex="0"]')].filter(n=>n.getClientRects().length&&!n.disabled);
+        const first=controls[0],last=controls.at(-1);
+        if(event.shiftKey&&document.activeElement===first){event.preventDefault();last?.focus();}
+        else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first?.focus();}
+    });
+    if (!window.BusvasPilot && shouldAutoOpenOnFirstVisit()) {
         setTimeout(() => {
             const activeSection = document.querySelector('.section.active-section');
             if (!activeSection || activeSection.id === 'home-section') {
@@ -1303,6 +1318,7 @@ function initBusvasSearch() {
     renderSearchHistory();
 
     async function handleSearchSubmit() {
+        if (window.BusvasPilot) { if(originInput.value.trim() && destInput.value.trim())addToSearchHistory(originInput.value,destInput.value); await window.BusvasPilot.search(originInput.value, destInput.value); return; }
         const origen = originInput.value.trim();
         const destino = destInput.value.trim();
         hideSuggestionList(originList);

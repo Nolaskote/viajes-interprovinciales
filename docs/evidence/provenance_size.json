@@ -1,0 +1,15 @@
+{
+  "before_bytes": 946200,
+  "after_bytes": 17519,
+  "reduction_percent": 98.14848869160853,
+  "before_sha256": "f2082bd2ae04cec3b8c8152aac42249e80b350204c28341df9d35998811af2a8",
+  "records_resolved": 2096,
+  "external_record_overrides": 80,
+  "fields_preserved": [
+    "source",
+    "recordCheckedAt",
+    "externalCheckedAt",
+    "terminalVerified",
+    "comparison"
+  ]
+}

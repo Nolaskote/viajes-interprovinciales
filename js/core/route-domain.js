@@ -49,5 +49,9 @@
             return { time, tomorrow, date, minutes: (date - now) / 60000 };
         }).sort((a, b) => a.date - b.date)[0] || null;
     }
-    return { normalize, routeKey, buildIndex, search, nextDeparture };
+    function provenanceFor(database, key) {
+        const override = database.records?.[key] || {};
+        return { ...(database.defaults || {}), ...override, source: database.sources?.[override.sourceId] || override.source || database.defaults?.source };
+    }
+    return { normalize, routeKey, buildIndex, search, nextDeparture, provenanceFor };
 });

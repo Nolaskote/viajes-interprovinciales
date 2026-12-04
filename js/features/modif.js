@@ -8,7 +8,7 @@
     // ========== CONFIGURACIÓN GLOBAL ==========
     const MODIF_CONFIG = {
         // Activar/desactivar sistema de sustitución
-        ACTIVE: true,  // Cambiar a false para mostrar datos reales
+        ACTIVE: false,  // Cambiar a false para mostrar datos reales
 
         // Mantener presionado (ms) para revelar temporalmente nombre+logo reales
         HOLD_REVEAL_MS: 2000,

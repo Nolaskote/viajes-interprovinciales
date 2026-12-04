@@ -1,0 +1,461 @@
+{
+  "origen": "Riobamba",
+  "cooperativas": 14,
+  "rutas": 50,
+  "horas": 265,
+  "contrastes_externos": 80,
+  "coincidencias_web": 71,
+  "verificados_en_terminal": 0,
+  "inventario": [
+    {
+      "cooperativa_id": "c-riobamba",
+      "destino": "Santo Domingo",
+      "rutas": 1,
+      "horas": 12,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-riobamba",
+      "destino": "Quito",
+      "rutas": 1,
+      "horas": 9,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-riobamba",
+      "destino": "Guayaquil",
+      "rutas": 1,
+      "horas": 4,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-riobamba",
+      "destino": "Puyo",
+      "rutas": 1,
+      "horas": 3,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-riobamba",
+      "destino": "Puyo - Tena",
+      "rutas": 1,
+      "horas": 6,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-riobamba",
+      "destino": "Macas",
+      "rutas": 1,
+      "horas": 9,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-riobamba",
+      "destino": "Gualaquiza - Zamora",
+      "rutas": 1,
+      "horas": 2,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-riobamba",
+      "destino": "Baños",
+      "rutas": 1,
+      "horas": 7,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-chimborazo",
+      "destino": "Quito",
+      "rutas": 1,
+      "horas": 16,
+      "contrastes_externos": 16,
+      "coincidencias": 16,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-chimborazo",
+      "destino": "Guayaquil",
+      "rutas": 1,
+      "horas": 6,
+      "contrastes_externos": 6,
+      "coincidencias": 6,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-bolivar",
+      "destino": "Guaranda",
+      "rutas": 1,
+      "horas": 8,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-10-noviembre",
+      "destino": "Guaranda - San Miguel",
+      "rutas": 1,
+      "horas": 4,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-10-noviembre",
+      "destino": "Guaranda - San Miguel - Chillanes",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-sangay",
+      "destino": "Latacunga",
+      "rutas": 1,
+      "horas": 7,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-vencedores",
+      "destino": "Quito-Quitumbe-Carcelén",
+      "rutas": 1,
+      "horas": 7,
+      "contrastes_externos": 7,
+      "coincidencias": 7,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-vencedores",
+      "destino": "Quito-Ibarra-Tulcán",
+      "rutas": 1,
+      "horas": 4,
+      "contrastes_externos": 4,
+      "coincidencias": 2,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-vencedores",
+      "destino": "Guayaquil-Portoviejo-Manta",
+      "rutas": 1,
+      "horas": 2,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-vencedores",
+      "destino": "La Troncal-Machala-Huaquillas",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-banos",
+      "destino": "Baños de agua santa",
+      "rutas": 1,
+      "horas": 3,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-banos",
+      "destino": "Coca (Puyo-Tena-Loreto)",
+      "rutas": 1,
+      "horas": 4,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-banos",
+      "destino": "Lago Agrio (Loreto-Coca-Sacha-Proyecto)",
+      "rutas": 1,
+      "horas": 2,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-banos",
+      "destino": "Shushufindi (Tena-Loreto-Coca-Sacha)",
+      "rutas": 1,
+      "horas": 2,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-banos",
+      "destino": "Libertad (Guayaquil-Santa Elena)",
+      "rutas": 1,
+      "horas": 3,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-banos",
+      "destino": "Guayaquil",
+      "rutas": 1,
+      "horas": 6,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-banos",
+      "destino": "Huaquillas (El Triunfo-Naranjal-Machala)",
+      "rutas": 1,
+      "horas": 3,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-banos",
+      "destino": "Manta (Guayaquil-Nobol-Jipijapa-Portoviejo)",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-patria",
+      "destino": "Guayaquil",
+      "rutas": 1,
+      "horas": 26,
+      "contrastes_externos": 26,
+      "coincidencias": 20,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-patria",
+      "destino": "Quito",
+      "rutas": 1,
+      "horas": 21,
+      "contrastes_externos": 21,
+      "coincidencias": 20,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-patria",
+      "destino": "Machala",
+      "rutas": 1,
+      "horas": 2,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-patria",
+      "destino": "Cuenca",
+      "rutas": 1,
+      "horas": 9,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-patria",
+      "destino": "Babahoyo",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-patria",
+      "destino": "Huaquillas",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-transportes-patria",
+      "destino": "Santa Elena",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-ejecutivo-ecuador",
+      "destino": "Quito",
+      "rutas": 1,
+      "horas": 21,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-ejecutivo-ecuador",
+      "destino": "Tena",
+      "rutas": 1,
+      "horas": 2,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-ejecutivo-ecuador",
+      "destino": "Guayaquil",
+      "rutas": 1,
+      "horas": 2,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-ejecutivo-ecuador",
+      "destino": "Cuenca",
+      "rutas": 1,
+      "horas": 9,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-ejecutivo-ecuador",
+      "destino": "Babahoyo",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-ejecutivo-ecuador",
+      "destino": "Huaquillas",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-ejecutivo-ecuador",
+      "destino": "Santa Elena",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-cita-express-int",
+      "destino": "Ibarra",
+      "rutas": 1,
+      "horas": 2,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-occidentales",
+      "destino": "Esmeraldas",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-taca",
+      "destino": "Ibarra",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-alausi",
+      "destino": "Alausí",
+      "rutas": 1,
+      "horas": 22,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-alausi",
+      "destino": "Huigra",
+      "rutas": 1,
+      "horas": 2,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-loja-internacional",
+      "destino": "Shushufindi",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-loja-internacional",
+      "destino": "Loja",
+      "rutas": 1,
+      "horas": 3,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-loja-internacional",
+      "destino": "Cariamanga",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-loja-internacional",
+      "destino": "Yantzaza",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    },
+    {
+      "cooperativa_id": "c-loja-internacional",
+      "destino": "Zapotillo",
+      "rutas": 1,
+      "horas": 1,
+      "contrastes_externos": 0,
+      "coincidencias": 0,
+      "verificados_terminal": 0
+    }
+  ]
+}
