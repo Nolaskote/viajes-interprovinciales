@@ -1,0 +1,31 @@
+{
+  "insertionRules": {
+    "firstAdAfter": 2,
+    "adEveryN": 3
+  },
+  "sponsors": [
+    {
+      "id": "sponsor-happy-vision-1",
+      "advertiser": "Happy Vision",
+      "instagramHandle": "@hv.opticas",
+      "adId": "ad-optica",
+      "campaignOrder": 1,
+      "reel": {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DZ8p-mJj8-h/",
+        "title": "Ópticas Happy Vision",
+        "description": "Publicación patrocinada de Ópticas Happy Vision Ecuador.",
+        "coverImage": "/img/anuncios/hv-reel-thumb.jpg"
+      },
+      "scope": {
+        "national": true,
+        "provinceIds": ["p-chimborazo"],
+        "terminalIds": ["t-riobamba"]
+      },
+      "label": "Publicidad",
+      "active": true,
+      "publishedAt": "2026-07-12T00:00:00Z",
+      "expiresAt": null
+    }
+  ]
+}

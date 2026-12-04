@@ -1,0 +1,27 @@
+{
+  "name": "Busvas – Horarios de Buses Ecuador",
+  "short_name": "Busvas",
+  "description": "Consulta rutas, terminales y horarios de buses interprovinciales en Ecuador.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#234f9e",
+  "categories": ["travel", "navigation"],
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/img/logos/android-chrome-192x192.png?v=20260908-01",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/img/logos/android-chrome-512x512.png?v=20260908-01",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

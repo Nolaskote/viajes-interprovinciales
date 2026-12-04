@@ -1,0 +1,36 @@
+{
+    "provincias": [
+        {
+            "id": "p-chimborazo",
+            "nombre": "Chimborazo",
+            "ciudades": [
+                {
+                    "id": "t-riobamba",
+                    "nombre": "Riobamba",
+                    "rutas": [
+                        {
+                            "numero": "05",
+                            "descripcion": "San Alfonso - Control Sur - Corona Real"
+                        },
+                        {
+                            "numero": "13",
+                            "descripcion": "BYPASS - Terminal - Media Luna - Hospital - Politécnica - Sixto Durán - Dolorosa - Hospital - Universidad - Condamine - Santa Rosa"
+                        },
+                        {
+                            "numero": "14",
+                            "descripcion": "Libertad - San Luis - Media Luna - Terminal - Politécnica - Hospital - Condamine - Dolorosa"
+                        },
+                        {
+                            "numero": "15",
+                            "descripcion": "Politécnica - Terminal - Unach"
+                        },
+                        {
+                            "numero": "16",
+                            "descripcion": "Calpi - La Paz - Politécnica /// Media Luna - Politécnica - Terminal"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,261 @@
+{
+    "places": [
+        {
+            "id": "v-anita",
+            "title": "¿Dónde vas a comer?",
+            "description": "Las tortillas de Mamá Anita. Comida tradicional y platos típicos de San Miguel de Bolivar",
+            "imagen": "/img/anuncios/banner-anita.png",
+            "links": {
+                "maps": "https://maps.app.goo.gl/JWjWiWVEeCrZhn5m9"
+            }
+        },
+        {
+            "id": "v-bambuka",
+            "title": "¿Dónde vas a comer?",
+            "description": "Bambuka, restobar, ven y disfruta de comida y un ambiente único.",
+            "imagen": "/img/anuncios/banner-bambuka.png",
+            "links": {
+                "maps": "https://bambuka.busvas.com/"
+            }
+        },
+        {
+            "id": "v-bubble-1",
+            "etiqueta": "Comida",
+            "title": "¿Dónde vas a comer?",
+            "description": "Bubble Planet, la mejor variedad de bubble tea en Riobamba.",
+            "imagen": "/img/anuncios/banner-bubble-1.png",
+            "links": {
+                "instagram": "https://www.instagram.com/bubbleplanetrbba"
+            }
+        },
+        {
+            "id": "v-sancho",
+            "etiqueta": "Comida",
+            "title": "¿Dónde vas a comer?",
+            "description": "Sancho Panza, Trattoria Cocina Artesanal",
+            "imagen": "/img/anuncios/banner-sancho-panza.png",
+            "links": {
+                "instagram": "https://www.instagram.com/sanchopanzacocinaartesanal/"
+            }
+        },
+        {
+            "id": "v-airbnb-riobamba",
+            "etiqueta": "Hospedaje",
+            "title": "¿Dónde vas a hospedarte?",
+            "description": "Alojamiento recomendado en Riobamba con opción de reserva en Airbnb.",
+            "embed": {
+                "provider": "airbnb",
+                "dataId": "1596750010732978856",
+                "view": "home",
+                "hidePrice": true,
+                "width": 450,
+                "height": 200,
+                "primaryUrl": "https://es-l.airbnb.com/rooms/1596750010732978856?guests=1&adults=1&s=66&source=embed_widget",
+                "secondaryUrl": "https://es-l.airbnb.com/rooms/1596750010732978856?guests=1&adults=1&s=66&source=embed_widget",
+                "primaryText": "Ver en Airbnb",
+                "secondaryText": "Vivienda rentada · Riobamba · ★Novedad · 3 habitaciones · 3 camas · 2 baños"
+            },
+            "links": {
+                "airbnb": "https://es-l.airbnb.com/rooms/1596750010732978856?guests=1&adults=1&s=66&source=embed_widget"
+            }
+        },
+        {
+            "id": "v-airbnb-banos-1",
+            "etiqueta": "Hospedaje",
+            "title": "¿Dónde vas a hospedarte?",
+            "description": "Alojamiento recomendado en Baños de Agua Santa con opción de reserva en Airbnb.",
+            "embed": {
+                "provider": "airbnb",
+                "dataId": "1586278085972009607",
+                "view": "home",
+                "hidePrice": true,
+                "width": 450,
+                "height": 200,
+                "primaryUrl": "https://es-l.airbnb.com/rooms/1586278085972009607?guests=1&adults=1&s=66&source=embed_widget",
+                "secondaryUrl": "https://es-l.airbnb.com/rooms/1586278085972009607?guests=1&adults=1&s=66&source=embed_widget",
+                "primaryText": "Ver en Airbnb",
+                "secondaryText": "Alojamiento · Baños de Agua Santa, Tungurahua"
+            },
+            "links": {
+                "airbnb": "https://es-l.airbnb.com/rooms/1586278085972009607?guests=1&adults=1&s=66&source=embed_widget"
+            }
+        },
+        {
+            "id": "v-booking-banos-1",
+            "etiqueta": "Hospedaje",
+            "title": "¿Dónde vas a hospedarte?",
+            "description": "Opción recomendada en Baños de Agua Santa para reservar en Booking.com.",
+            "imagen": "/img/viajero/booking-portilla.png",
+            "links": {
+                "booking": "https://www.booking.com/Share-Cw1DNB",
+                "web": "https://www.booking.com/Share-Cw1DNB"
+            }
+        }
+    ],
+    "placements": {
+        "home": [],
+        "provincias": {
+            "p-chimborazo": {
+                "places": [],
+                "terminales": {
+                    "t-riobamba": [
+                        "v-sancho",
+                        "v-bubble-1",
+                        "v-airbnb-riobamba"
+                    ]
+                }
+            },
+            "p-santo-domingo-tsachilas": {
+                "places": [],
+                "terminales": {
+                    "t-santo-domingo": [
+                        "v-bambuka"
+                    ]
+                }
+            },
+            "p-bolivar": {
+                "places": [],
+                "terminales": {
+                    "t-guaranda": [
+                        "v-anita"
+                    ]
+                }
+            },
+            "p-pichincha": {
+                "places": [],
+                "terminales": {
+                    "t-quitumbe": [],
+                    "t-carcelen": [],
+                    "t-san-miguel-bancos": []
+                }
+            },
+            "p-zamora-chinchipe": {
+                "places": [],
+                "terminales": {
+                    "t-yantzaza": [],
+                    "t-zamora": [],
+                    "t-el-pangui": []
+                }
+            },
+            "p-guayas": {
+                "places": [],
+                "terminales": {
+                    "t-guayaquil": []
+                }
+            },
+            "p-morona": {
+                "places": [],
+                "terminales": {
+                    "t-macas": []
+                }
+            },
+            "p-tungurahua": {
+                "places": [],
+                "terminales": {
+                    "t-ambato-sur": [],
+                    "t-banos-agua-santa": [
+                        "v-airbnb-banos-1",
+                        "v-booking-banos-1"
+                    ],
+                    "t-ambato-ingahurco": []
+                }
+            },
+            "p-sucumbios": {
+                "places": [],
+                "terminales": {
+                    "t-lago-agrio": []
+                }
+            },
+            "p-napo": {
+                "places": [],
+                "terminales": {
+                    "t-tena": []
+                }
+            },
+            "p-esmeraldas": {
+                "places": [],
+                "terminales": {
+                    "t-ciudad-esmeraldas": []
+                }
+            },
+            "p-imbabura": {
+                "places": [],
+                "terminales": {
+                    "t-ibarra": []
+                }
+            },
+            "p-loja": {
+                "places": [],
+                "terminales": {
+                    "t-loja": []
+                }
+            },
+            "p-pastaza": {
+                "places": [],
+                "terminales": {
+                    "t-puyo": []
+                }
+            },
+            "p-orellana": {
+                "places": [],
+                "terminales": {
+                    "t-el-coca": []
+                }
+            },
+            "p-carchi": {
+                "places": [],
+                "terminales": {
+                    "t-tulcan": []
+                }
+            },
+            "p-santa-elena": {
+                "places": [],
+                "terminales": {
+                    "t-santa-elena": []
+                }
+            },
+            "p-manabi": {
+                "places": [],
+                "terminales": {
+                    "t-manta": [],
+                    "t-portoviejo": [],
+                    "t-chone": []
+                }
+            },
+            "p-oro": {
+                "places": [],
+                "terminales": {
+                    "t-machala": []
+                }
+            },
+            "p-azuay": {
+                "places": [],
+                "terminales": {
+                    "t-cuenca": []
+                }
+            },
+            "p-canar": {
+                "places": [],
+                "terminales": {
+                    "t-azogues": []
+                }
+            },
+            "p-rios": {
+                "places": [],
+                "terminales": {
+                    "t-babahoyo": [],
+                    "t-quevedo": []
+                }
+            },
+            "p-cotopaxi": {
+                "places": [],
+                "terminales": {
+                    "t-latacunga": []
+                }
+            }
+        },
+        "defaults": {
+            "places": []
+        }
+    }
+}
