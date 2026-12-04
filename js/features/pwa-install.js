@@ -6,6 +6,7 @@
   const SHOW_DELAY_MS = 5000;
 
   let deferredPrompt = null;
+  let bannerReady = false;
 
   function isDismissed() {
     try {
@@ -25,6 +26,17 @@
 
   function getBanner() { return document.getElementById('pwa-install-banner'); }
   function getFab() { return document.getElementById('pwa-install-fab'); }
+
+  function consentPending() {
+    const consent = document.getElementById('cookie-consent-banner');
+    return consent && getComputedStyle(consent).display !== 'none';
+  }
+
+  function renderInstallHint() {
+    if (!deferredPrompt || consentPending()) return;
+    if (isDismissed()) showFab();
+    else if (bannerReady) showBanner();
+  }
 
   function showBanner() {
     const el = getBanner();
@@ -80,12 +92,17 @@
     deferredPrompt = e;
 
     if (isDismissed()) {
-      showFab();
+      renderInstallHint();
       return;
     }
 
-    setTimeout(showBanner, SHOW_DELAY_MS);
+    setTimeout(function () {
+      bannerReady = true;
+      renderInstallHint();
+    }, SHOW_DELAY_MS);
   });
+
+  window.addEventListener('busvas:cookie-consent', renderInstallHint);
 
   window.addEventListener('appinstalled', function () {
     deferredPrompt = null;

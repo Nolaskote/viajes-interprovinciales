@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-04T20:11:47.281Z",
+  "method": "Playwright; enlace directo y recarga reales, más inicialización de search con pilot temporalmente ausente para probar el orden de carga",
+  "checks": {
+    "directLinkModalHidden": true,
+    "reloadModalHidden": true,
+    "delayedModuleModalHidden": false
+  },
+  "passed": false,
+  "failure": "AssertionError [ERR_ASSERTION]: El enlace de consulta no debe abrir un formulario vacío durante la inicialización"
+}

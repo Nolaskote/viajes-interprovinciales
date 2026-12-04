@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-04T20:13:14.385Z",
+  "method": "Playwright; enlace directo y recarga reales, más inicialización de search con pilot temporalmente ausente para probar el orden de carga",
+  "checks": {
+    "directLinkModalHidden": true,
+    "reloadModalHidden": true,
+    "delayedModuleModalHidden": true
+  },
+  "passed": true
+}

@@ -12,10 +12,12 @@
     document.getElementById('cookie-accept-btn').addEventListener('click', function () {
         localStorage.setItem(STORAGE_KEY, 'accepted');
         banner.style.display = 'none';
+        window.dispatchEvent(new Event('busvas:cookie-consent'));
     });
 
     document.getElementById('cookie-reject-btn').addEventListener('click', function () {
         localStorage.setItem(STORAGE_KEY, 'essential');
         banner.style.display = 'none';
+        window.dispatchEvent(new Event('busvas:cookie-consent'));
     });
 })();

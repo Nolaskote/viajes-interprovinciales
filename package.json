@@ -9,7 +9,9 @@
     "test:territory": "node tests/territory_test.cjs",
     "test:extended": "node tests/extended_browser.cjs",
     "audit:mobile": "node tests/lighthouse.mjs",
-    "test:public": "node tests/public_smoke.cjs"
+    "test:public": "node tests/public_smoke.cjs",
+    "test:pwa-overlap": "node tests/pwa_overlap.test.cjs",
+    "test:route-restore": "node tests/route_restore.test.cjs"
   },
   "devDependencies": {
     "playwright": "1.62.1",

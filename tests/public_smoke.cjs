@@ -4,13 +4,13 @@ const BASE=process.env.BASE_URL||'https://busvas-piloto-tfm.vercel.app';
 const REPO=path.resolve(__dirname,'..');
 const out=path.join(__dirname,'artifacts/public');fs.mkdirSync(out,{recursive:true});
 (async()=>{
- const report={url:BASE,date:new Date().toISOString(),method:'Playwright con Edge de escritorio y viewport móvil; no sustituye Android real',sourceCommit:'2f38377a9797da4a8bef4cfdfbcb41c30ac6f8e0',http:[],checks:{},errors:[]};
+ const report={url:BASE,date:new Date().toISOString(),method:'Playwright con Edge de escritorio y viewport móvil; no sustituye Android real',sourceCommit:process.env.SOURCE_COMMIT||null,http:[],checks:{},errors:[]};
  const browser=await chromium.launch({channel:'msedge',headless:true});
  try{
   const context=await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,locale:'es-EC',timezoneId:'America/Guayaquil',serviceWorkers:'block'});
   await context.route(/googletagmanager|googlesyndication|google-analytics|doubleclick/,r=>r.abort());
   const page=await context.newPage();page.on('pageerror',e=>report.errors.push(String(e)));
-  for(const file of ['/','/js/core/route-domain.js','/js/features/pilot.js','/data/provenance.json']){
+  for(const file of ['/','/js/core/route-domain.js','/js/features/pilot.js','/data/provenance.json','/js/features/search.js','/js/features/pwa-install.js','/js/features/cookie-consent.js','/styles/features/pwa-install.css']){
    const r=await context.request.get(BASE+file,{timeout:30000});const bytes=await r.body();report.http.push({path:file,status:r.status(),bytes:bytes.length});assert.equal(r.status(),200);
    if(file!=='/'){const local=fs.readFileSync(path.join(REPO,file.slice(1)));assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),crypto.createHash('sha256').update(local).digest('hex'));}
   }
@@ -20,6 +20,7 @@ const out=path.join(__dirname,'artifacts/public');fs.mkdirSync(out,{recursive:tr
   report.checks.riobambaQuito=await page.locator('.pilot-route-card').count();assert.equal(report.checks.riobambaQuito,6);
   report.checks.publicQueryURL=page.url();await page.reload({waitUntil:'domcontentloaded'});await page.locator('#pilot-results-section[data-state="results"]').waitFor();
   report.checks.reload=await page.locator('.pilot-route-card').count();assert.equal(report.checks.reload,6);
+  await page.waitForFunction(()=>window.__BUSVAS_SEARCH_READY__);await page.waitForTimeout(500);report.checks.noWelcomeOverReload=!(await page.locator('#search-modal').isVisible());assert.equal(report.checks.noWelcomeOverReload,true);report.checks.assetVersion=await page.evaluate(()=>window.BUSVAS_ASSET_VERSION);
   report.checks.width=await page.evaluate(()=>({viewport:innerWidth,document:document.documentElement.scrollWidth}));assert.equal(report.checks.width.viewport,report.checks.width.document);
   await page.addStyleTag({content:'.pilot-route-card h3{filter:blur(7px)}'});await page.locator('#pilot-results-section').screenshot({path:path.join(out,'consulta_publicada.png')});
   await page.evaluate(()=>BusvasPilot.search('Sto. Domingo','Riobamba'));await page.locator('#pilot-results-section[data-state="results"]').waitFor();

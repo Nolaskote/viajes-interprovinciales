@@ -125,6 +125,12 @@
   display: flex;
 }
 
+/* La consulta prioriza horarios, procedencia y acciones de recuperación. */
+body.busvas-query-view .pwa-banner,
+body.busvas-query-view .pwa-fab {
+  display: none;
+}
+
 .pwa-fab:hover {
   transform: translateY(-2px);
   box-shadow: 0 6px 22px rgba(35, 79, 158, 0.55);

@@ -241,8 +241,12 @@ function initBusvasSearch() {
         if(event.shiftKey&&document.activeElement===first){event.preventDefault();last?.focus();}
         else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first?.focus();}
     });
-    if (!window.BusvasPilot && shouldAutoOpenOnFirstVisit()) {
+    function hasRestorableRouteContext() {
+        return /^#(?:consulta|territorio)\?/.test(window.location.hash);
+    }
+    if (!window.BusvasPilot && !hasRestorableRouteContext() && shouldAutoOpenOnFirstVisit()) {
         setTimeout(() => {
+            if (window.BusvasPilot || hasRestorableRouteContext()) return;
             const activeSection = document.querySelector('.section.active-section');
             if (!activeSection || activeSection.id === 'home-section') {
                 markAutoOpenSeen();
