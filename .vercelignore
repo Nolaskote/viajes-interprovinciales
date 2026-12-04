@@ -1,0 +1,8 @@
+.git
+node_modules
+docs
+tests
+package.json
+package-lock.json
+README.md
+*.log

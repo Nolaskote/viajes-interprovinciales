@@ -3,6 +3,17 @@
   "checks": {
     "keyboardProvince": "http://127.0.0.1:8767/#territorio?provincia=p-chimborazo",
     "keyboardTerminal": "http://127.0.0.1:8767/#territorio?provincia=p-chimborazo&terminal=t-riobamba",
+    "contacts": [
+      {
+        "href": "https://www.facebook.com/TransportesRiobamba/?locale=es_LA",
+        "name": "Facebook"
+      },
+      {
+        "href": "https://www.instagram.com/transportesriobamba/?hl=es",
+        "name": "Instagram"
+      }
+    ],
+    "referenceContrast": 10.75554372790968,
     "reloadTerminal": "Riobamba",
     "backProvince": "Chimborazo",
     "sourceAccess": "Riobamba → Santo Domingo"

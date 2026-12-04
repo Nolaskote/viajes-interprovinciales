@@ -18,7 +18,7 @@ Abrir http://127.0.0.1:8767. No hay compilación de producción. vercel.json con
 - `js/features/pilot.js`: resultados, estados, procedencia por hora y contexto de URL mediante History API.
 - `script.js`: exploración territorial, terminales, programación y contactos.
 - `js/features/search.js`: diálogo de consulta e historial reciente.
-- `css/pilot.css`: estilos móviles de la nueva consulta, foco y controles.
+- `styles/features/pilot.css`: estilos móviles de la nueva consulta, foco y controles.
 - `data/data.json`, `data/coop.json`, `data/provenance.json`: programación, operadores y metadatos de origen.
 
 JavaScript nativo mantiene el alojamiento estático y evita incorporar compilación a la base existente. React o Vue aportarían un modelo de componentes y estado más estructurado a costa de adaptar esa base y su cadena de construcción.
@@ -45,3 +45,7 @@ npm run audit:mobile
 
 Tablero de requisitos: https://github.com/users/Nolaskote/projects/1. Las incidencias R01–R12 relacionan criterios, commits y pruebas. La evaluación final y el contraste completo en el terminal requieren sus propios registros. El repositorio no incluye nombres, contactos ni respuestas individuales de los participantes.
 Sitio web de viajes interprovinciales, preparado para subir archivos y desplegar en Vercel.
+
+## Contrato HTTP en Postman
+
+La colección `tests/Busvas.postman_collection.json` contiene cuatro peticiones y ocho aserciones. Se puede importar en Postman o ejecutar con `npx newman run tests/Busvas.postman_collection.json`. El registro ejecutado está en `docs/evidence/postman_newman.json`.
