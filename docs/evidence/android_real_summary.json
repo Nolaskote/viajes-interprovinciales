@@ -3,7 +3,7 @@
   "android": "16",
   "chrome": "158.0.8127.107",
   "method": "Acciones manuales del usuario y capturas de solo lectura por USB",
-  "updated_at_utc": "2026-12-04T21:11:42.680709+00:00",
+  "updated_at_utc": "2026-12-04T21:30:13.900032+00:00",
   "public_version_during_guided_tests": "20261204-android1",
   "cases": [
     {
@@ -53,8 +53,9 @@
     },
     {
       "id": "A10",
-      "estado": "Rotación superada; distribución ajustada en código",
-      "observacion": "El usuario confirma rotación y lectura con sensación de contenido muy junto. La captura horizontal confirma orientación 1600 × 720 y poco espacio útil bajo cabecera, publicidad y barras. El commit 5de3fa7 pasa esas barras al flujo de desplazamiento y oculta el anuncio en ventanas horizontales de hasta 500 CSS px de altura; ensayo automatizado local superado."
+      "estado": "Rotación y distribución posterior comprobadas",
+      "observacion": "El usuario confirma rotación y lectura con sensación de contenido muy junto. La captura horizontal confirma orientación 1600 × 720 y poco espacio útil bajo cabecera, publicidad y barras. El commit 5de3fa7 pasa esas barras al flujo de desplazamiento y oculta el anuncio en ventanas horizontales de hasta 500 CSS px de altura; ensayo automatizado local superado.",
+      "observacion_posterior": "Tras recargar con conexión la versión publicada, el usuario confirma «si se ve ahora». La captura horizontal muestra el listado y sus controles sin las barras de navegación y favoritos superpuestas; las tarjetas observadas están plegadas."
     },
     {
       "id": "A11",
@@ -67,5 +68,8 @@
     "8a6c4cf",
     "77aa222",
     "5de3fa7"
-  ]
+  ],
+  "latest_published_version": "20261204-android3",
+  "latest_published_source_commit": "5de3fa79c76791f1b4f9902969ab81cd45100bca",
+  "public_regression_checks_passed": 4
 }

@@ -1,8 +1,8 @@
 {
   "url": "https://busvas-piloto-tfm.vercel.app",
-  "date": "2026-12-04T20:31:18.081Z",
+  "date": "2026-12-04T21:27:03.015Z",
   "method": "Playwright con Edge de escritorio y viewport móvil; no sustituye Android real",
-  "sourceCommit": "8a6c4cfae1a3da354507040d5f79f928d5d72519",
+  "sourceCommit": "5de3fa79c76791f1b4f9902969ab81cd45100bca",
   "http": [
     {
       "path": "/",
@@ -17,7 +17,7 @@
     {
       "path": "/js/features/pilot.js",
       "status": 200,
-      "bytes": 13405
+      "bytes": 13566
     },
     {
       "path": "/data/provenance.json",
@@ -42,7 +42,7 @@
     {
       "path": "/styles/features/pwa-install.css",
       "status": 200,
-      "bytes": 3090
+      "bytes": 3192
     }
   ],
   "checks": {
@@ -50,7 +50,7 @@
     "publicQueryURL": "https://busvas-piloto-tfm.vercel.app/#consulta?origen=Riobamba&destino=Quito",
     "reload": 6,
     "noWelcomeOverReload": true,
-    "assetVersion": "20261204-android1",
+    "assetVersion": "20261204-android3",
     "width": {
       "viewport": 390,
       "document": 390

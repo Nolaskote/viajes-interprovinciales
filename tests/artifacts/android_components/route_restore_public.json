@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04T20:31:36.088Z",
+  "date": "2026-12-04T21:27:04.148Z",
   "method": "Playwright; enlace directo y recarga reales, más inicialización de search con pilot temporalmente ausente para probar el orden de carga",
   "checks": {
     "directLinkModalHidden": true,

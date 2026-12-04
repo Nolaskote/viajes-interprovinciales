@@ -2,18 +2,18 @@
   "project": "busvas-piloto-tfm",
   "url": "https://busvas-piloto-tfm.vercel.app/",
   "dashboard": "https://vercel.com/protactive/busvas-piloto-tfm",
-  "method": "Vercel Drop; actualización del proyecto existente y comprobación pública",
-  "source_commit": "8a6c4cfae1a3da354507040d5f79f928d5d72519",
-  "bundle_sha256": "487d91c6f5051a964c0dbbea4d62a1cc87cd79d4f6670138eb25cca7cd5952e7",
-  "asset_version": "20261204-android1",
+  "method": "Vercel Drop; actualización del mismo proyecto existente y comprobación de la URL pública",
+  "source_commit": "5de3fa79c76791f1b4f9902969ab81cd45100bca",
+  "bundle_sha256": "23e3e2fdbfc855ce71041d7e40bd4ddbbbd1f60e81be4d49f6fdc31075dccb6d",
+  "asset_version": "20261204-android3",
   "client_date": "2026-12-04",
-  "verified_at_utc": "2026-12-04T20:34:24.011542+00:00",
+  "verified_at_utc": "2026-12-04T21:28:14.253840+00:00",
   "verified_http_and_runtime": true,
   "github_auto_deploy_connected": false,
   "public_checks": {
     "smoke": true,
     "pwa_overlap": true,
-    "route_restore": true
-  },
-  "notes": "La URL inmutable del despliegue inicial se conserva en deployments/20261204_initial.json. La dirección estable sirve los archivos corregidos; sus huellas se contrastan con el código local en public_smoke.cjs."
+    "route_restore": true,
+    "landscape": true
+  }
 }

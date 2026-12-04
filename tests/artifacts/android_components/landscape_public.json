@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-04T21:27:04.133Z",
+  "method": "Playwright; viewport 800 × 252 CSS px para reproducir la altura reducida observada en el Redmi, sin sustituir la comprobación física",
+  "checks": {
+    "positions": {
+      ".navbar": "static",
+      ".path-bar": "relative",
+      ".favorite-modal": "relative"
+    },
+    "savedRouteRetained": true,
+    "adHidden": true,
+    "routeControlReachable": true,
+    "width": {
+      "viewport": 800,
+      "document": 800
+    },
+    "portraitFixedNavigation": true
+  },
+  "passed": true
+}
