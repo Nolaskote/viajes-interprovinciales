@@ -23,3 +23,16 @@
 .route-reference-label{display:inline-block;background:#fff1c6;color:#463300;padding:.4rem .5rem;border-radius:5px;font-size:.8rem;line-height:1.4}
 @media(min-width:48rem){.pilot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pilot-section{padding:1.5rem}.pilot-section h2{font-size:1.9rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+/* En teléfonos apaisados, los controles siguen el desplazamiento y liberan altura. */
+@media(orientation:landscape) and (max-height:500px){
+ .navbar{position:static!important;min-height:44px;padding:.15rem .5rem}
+ .navbar .img-logo{max-height:30px}
+ .ads-container{display:none!important}
+ .path-bar{position:relative!important;inset:auto!important;transform:none!important;width:95%;height:auto!important;min-height:44px;margin:.3rem auto;padding:.15rem}
+ .path-btn{min-height:44px;padding:.3rem .6rem}
+ .favorite-modal{position:relative!important;inset:auto!important;transform:none!important;width:95%!important;max-width:95%!important;min-width:0!important;margin:.3rem auto;height:auto!important}
+ .favorite-modal.favorite-modal--empty{display:none!important}
+ .favorite-modal-header{min-height:44px;padding:.2rem .5rem}
+ .favorite-routes-list{max-height:50vh}
+ .main-content{padding-top:.3rem}
+}
