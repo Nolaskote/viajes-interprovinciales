@@ -634,7 +634,7 @@
             →
             <a href="#" class="favorite-city-link" data-city="${escapeHtml(route.destino)}" data-destination="${escapeHtml(route.origen)}" title="Ir a ${escapeHtml(route.destino)}">${escapeHtml(route.destino)}</a>
           </span>
-          <span class="favorite-hour">${escapeHtml(displayHour)}${route.precio ? ' • $' + escapeHtml(route.precio) : ''}</span>
+          <span class="favorite-hour">${escapeHtml(displayHour)}</span>
           <div class="favorite-route-controls">
             ${metaHtml}
             ${schedulesButtonHtml}

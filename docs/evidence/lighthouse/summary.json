@@ -1,7 +1,7 @@
 [
   {
     "run": 1,
-    "date": "2026-12-04T01:19:14.778Z",
+    "date": "2026-12-04T04:25:37.749Z",
     "lighthouseVersion": "13.7.0",
     "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
     "throttling": {
@@ -14,22 +14,22 @@
     },
     "formFactor": "mobile",
     "scores": {
-      "performance": 57.99999999999999,
+      "performance": 55.00000000000001,
       "accessibility": 100,
       "best-practices": 73,
       "seo": 100
     },
     "metrics": {
-      "first-contentful-paint": 2921.6975,
-      "largest-contentful-paint": 10742.697499999998,
-      "total-blocking-time": 411,
+      "first-contentful-paint": 4896.766,
+      "largest-contentful-paint": 4896.766,
+      "total-blocking-time": 552,
       "cumulative-layout-shift": 0,
-      "speed-index": 4050.993329615646
+      "speed-index": 5099.5145707930915
     }
   },
   {
     "run": 2,
-    "date": "2026-12-04T01:19:40.408Z",
+    "date": "2026-12-04T04:26:19.277Z",
     "lighthouseVersion": "13.7.0",
     "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
     "throttling": {
@@ -42,22 +42,22 @@
     },
     "formFactor": "mobile",
     "scores": {
-      "performance": 60,
+      "performance": 43,
       "accessibility": 100,
       "best-practices": 73,
       "seo": 100
     },
     "metrics": {
-      "first-contentful-paint": 2918.3099999999995,
-      "largest-contentful-paint": 10165.278999999999,
-      "total-blocking-time": 370,
-      "cumulative-layout-shift": 0.001999590823496431,
-      "speed-index": 3853.6358258965497
+      "first-contentful-paint": 2957.5425,
+      "largest-contentful-paint": 10719.18825,
+      "total-blocking-time": 1420,
+      "cumulative-layout-shift": 0,
+      "speed-index": 3737.5110101263444
     }
   },
   {
     "run": 3,
-    "date": "2026-12-04T01:20:04.001Z",
+    "date": "2026-12-04T04:26:48.122Z",
     "lighthouseVersion": "13.7.0",
     "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
     "throttling": {
@@ -70,17 +70,17 @@
     },
     "formFactor": "mobile",
     "scores": {
-      "performance": 61,
+      "performance": 54,
       "accessibility": 100,
       "best-practices": 73,
       "seo": 100
     },
     "metrics": {
-      "first-contentful-paint": 2910.6375000000007,
-      "largest-contentful-paint": 10365.637500000003,
-      "total-blocking-time": 341,
+      "first-contentful-paint": 2937.01,
+      "largest-contentful-paint": 10823.01,
+      "total-blocking-time": 586,
       "cumulative-layout-shift": 0,
-      "speed-index": 3846.4260096247626
+      "speed-index": 3932.2107636749047
     }
   }
 ]

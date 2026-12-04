@@ -44,10 +44,11 @@
             lines.push('🕐 Todos los horarios: ' + horarios.join(' · '));
         }
 
-        if (precio) lines.push('💰 Precio: $' + precio);
         var lugar = [terminal, provincia].filter(Boolean).join(', ');
         if (lugar) lines.push('🏛️ Terminal: ' + lugar);
-        lines.push('', '🔗 busvas.com');
+        var queryUrl = new URL(window.location.href);
+        queryUrl.hash = 'consulta?' + new URLSearchParams({origen: origen, destino: destino}).toString();
+        lines.push('', 'Horario referencial. Confirme la salida con la cooperativa o el terminal.', '🔗 ' + queryUrl.href);
         return lines.join('\n');
     }
 

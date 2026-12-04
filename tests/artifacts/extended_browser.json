@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04T01:43:50.321Z",
+  "date": "2026-12-04T04:29:46.350Z",
   "browser": "158.0.4370.45",
   "device": "escritorio con viewport móvil simulado",
   "checks": {
@@ -9,6 +9,7 @@
     },
     "saved": 1,
     "shared": "Consulta de horarios referenciales de Riobamba a Quito. Confirme con la cooperativa. http://127.0.0.1:8767/#consulta?origen=Riobamba&destino=Quito",
+    "favoriteShared": "🚌 *Horario encontrado en Busvas*\r\n\r\n🏢 Cooperativa: *Coop Riobamba*\r\n🗺️ Ruta: Riobamba → Quito\r\n⏰ Salida seleccionada: *03:45*\r\n🕐 Todos los horarios: 03:45 · 04:45 · 06:15 · 10:30 · 11:15 · 13:45 · 16:00 · 16:45 · 21:30\r\n\r\nHorario referencial. Confirme la salida con la cooperativa o el terminal.\r\n🔗 http://127.0.0.1:8767/#consulta?origen=Riobamba&destino=Quito",
     "savedAfterReload": 1,
     "editFocus": "search-origin",
     "keyboardNext": "search-dest",
