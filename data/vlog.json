@@ -1,0 +1,131 @@
+{
+  "settings": {
+    "homeMode": "published"
+  },
+  "items": [
+    {
+      "id": "vlog-chimborazo-instagram-1",
+      "platform": "instagram",
+      "title": "Video vlog de la comunidad - Riobamba, Chimborazo",
+      "description": "DESCONECTATE DEL 🌎 Y CONECTA CONTIGO☕ Ven a disfrutar el mejor aroma del café, en la ciudad de Riobamba. La promoción es válida, hasta agotar existencias. Estamos ubicados en las calles Guayaquil entre Pichincha y Rocafuerte, ingresando por el local Elite Commerce. #ataraxia #cafelocal #restaurante #clientefeliz",
+      "coverImage": "/img/vlog/vlog-chimborazo-instagram-1.jpg",
+      "url": "https://www.instagram.com/reel/DWUt1w7kWec/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
+      "cityName": "Riobamba",
+      "terminalId": "t-riobamba",
+      "provinceId": "p-chimborazo",
+      "provinceName": "Chimborazo",
+      "publishedAt": "2026-03-26T00:00:00Z"
+    },
+    {
+      "id": "vlog-tungurahua-instagram-1",
+      "platform": "instagram",
+      "title": "Baños de Agua Santa - Tungurahua",
+      "description": "Es un lugar precioso que si o si tienen que conocer 🇪🇨😍 el laberinto del dragón - en Baños de Agua Santa 📍 #bañosdeaguasanta #ecuador #bañosecuador",
+      "coverImage": "/img/vlog/vlog-tungurahua-instagram-1.jpg",
+      "url": "https://www.instagram.com/reel/DVr6EKwjC9M/?igsh=MXN0ZGxtZHlxODFteA==",
+      "cityName": "Baños de Agua Santa",
+      "terminalId": "t-banos-agua-santa",
+      "provinceId": "p-tungurahua",
+      "provinceName": "Tungurahua",
+      "publishedAt": "2026-03-15T12:00:00Z"
+    },
+    {
+      "id": "vlog-napo-instagram-1",
+      "platform": "instagram",
+      "title": "Reel destacado de Napo",
+      "description": "📍 Ubicado en el Cantón Archidona, provincia de Napo. El Geositio \"Churo\" es un lugar que vale la pena visitar. ❤️ Tip para llegar: Desde la ciudad de Tena, tomar la vía hacia Archidona y continuar en dirección a Cotundo. Una vez en Cotundo, seguir por la E45 hacia el Geositio Churo (en Google Maps les sale la ubicación precisa). ¿Se animarían a vivir esta experiencia? 😍 #turismonapo #turismoecuador #cascadas #amazoniaecuador #amazoniaecuatoriana",
+      "coverImage": "/img/vlog/vlog-napo-instagram-1.jpg",
+      "url": "https://www.instagram.com/reel/DV91uKlEV56/",
+      "provinceId": "p-napo",
+      "provinceName": "Napo",
+      "publishedAt": "2026-03-23T00:00:00Z"
+    },
+    {
+      "id": "vlog-napo-instagram-2",
+      "platform": "instagram",
+      "title": "Publicación destacada de Napo",
+      "description": "Legar a laverde HABITAT es más fácil y divertido de lo que crees 💚 a solo 2h y 30 min de Quito 👉🏼 siempre estamos abiertos tu solo escríbenos",
+      "coverImage": "/img/vlog/vlog-napo-instagram-2.jpg",
+      "url": "https://www.instagram.com/p/DWQLQYODADZ/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
+      "provinceId": "p-napo",
+      "provinceName": "Napo",
+      "publishedAt": "2026-03-24T00:00:00Z"
+    },
+    {
+      "id": "vlog-tena-instagram-1",
+      "platform": "instagram",
+      "title": "Reel destacado de Tena",
+      "description": "ChinguDogs 🧀🍫🍓 Street vibe coreana, versión dulce y adictiva. #corndogs #banderillas #chingumarket",
+      "coverImage": "/img/vlog/vlog-tena-instagram-1.jpg",
+      "url": "https://www.instagram.com/reel/DVSCiQbjcmp/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+      "cityName": "Tena",
+      "terminalId": "t-tena",
+      "provinceId": "p-napo",
+      "provinceName": "Napo",
+      "publishedAt": "2026-04-27T00:00:00Z"
+    },
+    {
+      "id": "vlog-tena-instagram-2",
+      "platform": "instagram",
+      "title": "Nuevo reel de Tena",
+      "description": "Banderillas en chingu 😋😋😋😋 #tena #banderilla",
+      "coverImage": "/img/vlog/vlog-tena-instagram-2.jpg",
+      "url": "https://www.instagram.com/reel/DVg_IrHDxEF/?igsh=MTZxc21mb3I4Z25qdQ==",
+      "cityName": "Tena",
+      "terminalId": "t-tena",
+      "provinceId": "p-napo",
+      "provinceName": "Napo",
+      "publishedAt": "2026-04-27T00:05:00Z"
+    },
+    {
+      "id": "vlog-pichincha-instagram-1",
+      "platform": "instagram",
+      "title": "Reel destacado de Pichincha",
+      "description": "Lugares turísticos para visitar en Ecuador 🇪🇨 #ecuador #lugaresparavisitar #turismo #destinos #lugaresturisticos",
+      "coverImage": "/img/vlog/vlog-pichincha-instagram-1.jpg",
+      "url": "https://www.instagram.com/reel/DWRUwpfEhLV/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
+      "provinceId": "p-pichincha",
+      "provinceName": "Pichincha",
+      "publishedAt": "2026-03-24T00:00:00Z"
+    },
+    {
+      "id": "vlog-azuay-instagram-1",
+      "platform": "instagram",
+      "title": "Reel destacado de Cuenca - Azuay",
+      "description": "Un restaurante en Cuenca, Ecuador 🇪🇨 que es de esos clásicos a los que me encanta volver: La María 📍 #cuenca #azuay #gastronomia #ecuador",
+      "coverImage": "/img/vlog/vlog-azuay-instagram-1.jpg",
+      "url": "https://www.instagram.com/reel/DcMQ6tcN-84/?igsi=ZHd2YjAzOGljZG1p",
+      "cityName": "Cuenca",
+      "terminalId": "t-cuenca",
+      "provinceId": "p-azuay",
+      "provinceName": "Azuay",
+      "publishedAt": "2026-08-27T00:00:00Z"
+    },
+    {
+      "id": "vlog-tena-instagram-3",
+      "platform": "instagram",
+      "title": "Reel destacado de Tena",
+      "description": "¿Ya conoces nuestros horarios? 👀✨ Desayunos 8:00 a.m. - 11:30 a.m. | Comida y cenas 5:00 p.m. - 10:00 p.m. Desde un buen café para empezar el día hasta platos y cocteles para cerrar la tarde 🌿💚 Te esperamos en La Guacharaca, Tena.",
+      "coverImage": "/img/vlog/vlog-tena-instagram-3.jpg",
+      "url": "https://www.instagram.com/reel/DbwGNmdBOck/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
+      "cityName": "Tena",
+      "terminalId": "t-tena",
+      "provinceId": "p-napo",
+      "provinceName": "Napo",
+      "publishedAt": "2026-08-27T00:10:00Z"
+    },
+    {
+      "id": "vlog-tena-instagram-4",
+      "platform": "instagram",
+      "title": "Nuevo reel de Tena",
+      "description": "La Guacharaca sigue aquí, pero comienza una nueva historia 💚🦜 Nuevos sabores, cócteles de autor y momentos que harán de cada visita una experiencia especial, en Tena, Napo.",
+      "coverImage": "/img/vlog/vlog-tena-instagram-4.jpg",
+      "url": "https://www.instagram.com/reel/Dbov4cph3NJ/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
+      "cityName": "Tena",
+      "terminalId": "t-tena",
+      "provinceId": "p-napo",
+      "provinceName": "Napo",
+      "publishedAt": "2026-08-27T00:20:00Z"
+    }
+  ]
+}

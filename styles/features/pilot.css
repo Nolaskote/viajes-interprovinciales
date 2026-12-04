@@ -1,0 +1,25 @@
+.pilot-section{color:#172c45;text-align:left;max-width:1120px;margin:0 auto;padding:1rem;animation:none}
+.busvas-query-view #spa-static-under-sections,.busvas-query-view #spa-static-adzone,.busvas-query-view .path-bar,.busvas-query-view #pwa-install-banner{display:none!important}
+.busvas-query-view #back-btn{display:inline-flex!important;opacity:1;visibility:visible}
+.busvas-query-view .footer-legal{color:#fff}
+.footer-copy,.seo-footer-text p,.seo-footer-text a{color:#fff!important}
+.footer-contact a,.footer-links a{display:inline-block;min-height:32px;padding:6px 3px}
+.pilot-section h2:focus{outline:none;box-shadow:none}
+#taxi-btn,#panic-button,#btn-urbano,.route-price{display:none!important}
+.route-source-button{min-height:44px;background:#fff;color:#19376f;font:inherit;padding:.5rem;border:2px solid #19376f;border-radius:5px;margin:.5rem 0}
+.pilot-section h2{display:block;color:#fff;font-size:1.5rem;line-height:1.25}
+.pilot-section>.pilot-query,.pilot-timing{color:#fff;line-height:1.6}
+.pilot-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;margin:1.2rem 0}
+.pilot-route-card,.pilot-state{background:#fff;border:1px solid #d3dfeb;border-radius:12px;padding:1.15rem;box-shadow:0 5px 14px #0002;overflow-wrap:anywhere}
+.pilot-route-card h3{color:#19376f;font-size:1.25rem;margin:0 0 1rem}.pilot-route-card p{margin:.65rem 0;line-height:1.5}
+.pilot-reference{display:block;background:#fff1c6;color:#463300;padding:.6rem;border:1px solid #8e6c16;border-radius:6px;font-weight:650}
+.pilot-next{font-size:1.15rem}.pilot-section select{display:block;width:100%;min-height:44px;font:inherit;padding:.55rem;margin:.4rem 0 1rem;color:#172c45;background:#fff;border:1px solid #576b82;border-radius:6px}
+.pilot-section details{border-top:1px solid #ccd7e2;margin-top:1rem;padding-top:.8rem}.pilot-section summary{min-height:44px;cursor:pointer;font-weight:650;line-height:1.5}
+.pilot-source{font-size:.94rem}.pilot-source a{color:#19376f;text-decoration:underline;display:inline-block;min-height:36px;line-height:1.5}.pilot-confirm,.pilot-correction{margin-right:1rem}
+.pilot-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}.pilot-actions button{font:inherit;font-weight:650;min-height:44px;border:2px solid #19376f;border-radius:8px;padding:.55rem .85rem;background:#234f9e;color:#fff;cursor:pointer}
+.pilot-section button[data-pilot-action="edit"],.pilot-section button[data-pilot-action="home"]{background:#fff;color:#19376f}
+.pilot-feedback{color:#fff;line-height:1.5}.pilot-missing{padding:.7rem;background:#fff1c6;color:#463300}
+:focus-visible{outline:3px solid #172c45;outline-offset:3px;box-shadow:0 0 0 3px #fff,0 0 0 6px #172c45}
+.route-reference-label{display:inline-block;background:#fff1c6;color:#463300;padding:.4rem .5rem;border-radius:5px;font-size:.8rem;line-height:1.4}
+@media(min-width:48rem){.pilot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pilot-section{padding:1.5rem}.pilot-section h2{font-size:1.9rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

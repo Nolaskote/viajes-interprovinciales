@@ -1,0 +1,435 @@
+{
+    "c-riobamba": {
+        "nombre": "Coop Riobamba",
+        "verificado": "si",
+        "telefono_gerencia": [
+            "03 296 1583",
+            "0993976357"
+        ],
+        "redes": {
+            "facebook": "https://www.facebook.com/TransportesRiobamba/?locale=es_LA",
+            "instagram": "https://www.instagram.com/transportesriobamba/?hl=es",
+            "email": "transportesriobamba62@gmail.com"
+        },
+        "rating_global": {},
+        "servicios": [
+            "Encomiendas"
+        ]
+    },
+    "c-chimborazo": {
+        "nombre": "Coop Chimborazo",
+        "telefono_gerencia": "(03) 2962 012",
+        "redes": {
+            "web": "https://cooperativachimborazo.com"
+        },
+        "rating_global": {}
+    },
+    "c-bolivar": {
+        "nombre": "Coop Bolívar",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-10-noviembre": {
+        "nombre": "Coop 10 de Noviembre",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-sangay": {
+        "nombre": "Transportes Sangay",
+        "telefono_gerencia": "",
+        "redes": {
+            "facebook": "https://www.facebook.com/cooperativadetransportesangay",
+            "email": "cooperativadetransportesangay@gmail.com"
+        },
+        "rating_global": {}
+    },
+    "c-transportes-banos": {
+        "nombre": "Transportes Baños",
+        "telefono_gerencia": "098 900 7838",
+        "redes": {
+            "facebook": "https://www.facebook.com/cooperativadetransportesbanos",
+            "web": "https://www.cooperativabanos.com.ec/",
+            "instagram": "https://www.instagram.com/coop.banos"
+        },
+        "rating_global": {}
+    },
+    "c-ejecutivo-ecuador": {
+        "nombre": "Ejecutivo Ecuador",
+        "telefono_gerencia": "032 962 011",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-atenas": {
+        "nombre": "Transportes Atenas",
+        "telefono_gerencia": "02 3007007",
+        "redes": {
+            "facebook": "https://www.facebook.com/profile.php?id=100064103738896"
+        },
+        "rating_global": {}
+    },
+    "c-cariamanga": {
+        "nombre": "Union Cariamanga Int",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-union-yanzatza": {
+        "nombre": "Unión Yanzatza",
+        "telefono_gerencia": "(07) 232-4717",
+        "redes": {
+            "facebook": "https://www.facebook.com/unionyanzatza",
+            "instagram": "https://www.instagram.com/unionyanzatza?fbclid=IwY2xjawMrOUtleHRuA2FlbQIxMABicmlkETE5RHBJd3ByZTV1V3BqMmFvAR5_3AEZfru2Ov7tXq_wXjX2Vjqllhx7ewUzX5CedcA9aZ4-0jhNVrrOpyk8Ng_aem_uA4BuG5gsYQ7idoU1CANEA",
+            "web": "https://unionyanzatza.com.ec/?fbclid=IwY2xjawMp9adleHRuA2FlbQIxMABicmlkETE2bkRsTTN3VUNLVmFhdjByAR5YVQ5Y5leifsMOH3JTkcNUpGLRPsgPGApsLoNZ-s1IZkOHsf_VU92e0QZgPA_aem_w0bPse_KdHf6ORxZY4Zy9g"
+        },
+        "rating_global": {},
+        "servicios": [
+            "Encomiendas",
+            "Atención de 07:00 a 20:00"
+        ]
+    },
+    "c-viajeros-internacional": {
+        "nombre": "Viajeros Internacional",
+        "telefono_gerencia": "0335298",
+        "redes": {
+            "facebook": "https://www.facebook.com/profile.php?id=100064276830053&locale=es_LA",
+            "instagram": "https://www.instagram.com/coopviajerosinternacional/?hl=es"
+        },
+        "rating_global": {},
+        "servicios": [
+            "Encomiendas",
+            "Atención de 07:00 a 12:00 y 14:00 a 20:30"
+        ]
+    },
+    "c-cita-express-int": {
+        "nombre": "Cita Express Internacional",
+        "telefono_gerencia": "098 258 4492",
+        "redes": {
+            "web": "https://www.transportescita.com/sitio/"
+        },
+        "rating_global": {}
+    },
+    "c-santa-servicio-especial": {
+        "nombre": "Santa Serivicio Especial",
+        "telefono_gerencia": "0998350223",
+        "redes": {
+            "web": "https://cooperativasanta.ec/"
+        },
+        "rating_global": {}
+    },
+    "c-expreso-banos": {
+        "nombre": "Expreso de Baños",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-aguila-dorada": {
+        "nombre": "Águila Dorada",
+        "telefono_gerencia": "0958722711",
+        "redes": {
+            "facebook": "https://www.facebook.com/TransportesAguilaDorada/"
+        },
+        "rating_global": {}
+    },
+    "c-putumayo": {
+        "nombre": "Transportes Putumayo",
+        "telefono_gerencia": "09 6236 9096",
+        "redes": {
+            "facebook": "https://www.facebook.com/p/Cooperativa-de-Transportes-Putumayo-100057664382007/?locale=es_LA"
+        },
+        "rating_global": {}
+    },
+    "c-el-dorado": {
+        "nombre": "Transportes El Dorado",
+        "telefono_gerencia": "0959452352",
+        "redes": {
+            "facebook": "https://www.facebook.com/CooperativaDeTransportesElDorado/"
+        },
+        "rating_global": {}
+    },
+    "c-zaracay": {
+        "nombre": "Transportes Zaracay",
+        "telefono_gerencia": "098 026 8435",
+        "redes": {
+            "facebook": "https://www.facebook.com/oficialtransporteszaracay?locale=es_LA",
+            "web": "https://www.transporteszaracay.com.ec/",
+            "instagram": "https://www.instagram.com/transportes_zaracay/?hl=es",
+            "email": "secretaria@transporteszaracay.com.ec"
+        },
+        "rating_global": {}
+    },
+    "c-san-francisco-oriental": {
+        "nombre": "San Francisco Oriental",
+        "telefono_gerencia": "099 704 9828",
+        "redes": {
+            "facebook": "https://www.facebook.com/tourisanfrancisco",
+            "instagram": "https://www.instagram.com/tourisanfrancisco/",
+            "email": "sfsecretaria@tourisanfrancisco.com"
+        },
+        "rating_global": {}
+    },
+    "c-transportes-vencedores": {
+        "nombre": "Trans Vencedores",
+        "telefono_gerencia": "(03) 230-6100",
+        "redes": {
+            "facebook": "https://www.facebook.com/transvencedores?locale=es_LA",
+            "instagram": "https://www.instagram.com/transvencedores",
+            "web": "https://transvencedores.com.ec",
+            "email": "coop_transvencedores@hotmail.com"
+        },
+        "rating_global": {}
+    },
+    "c-transportes-patria": {
+        "nombre": "Coop Patria",
+        "telefono_gerencia": "",
+        "redes": {
+            "facebook": "https://www.facebook.com/cooppatriaec?locale=es_LA",
+            "instagram": "https://www.instagram.com/cooperativapatriaec/?hl=es",
+            "web": "https://cooperativapatria.com",
+            "email": ""
+        },
+        "rating_global": {}
+    },
+    "c-nambija-internacional": {
+        "nombre": "Nambija Internacional",
+        "telefono_gerencia": "",
+        "redes": {
+            "facebook": "https://www.facebook.com/coopnambija",
+            "instagram": "https://www.instagram.com/tourisanfrancisco/",
+            "email": "coopnambija1987@gmail.com"
+        },
+        "rating_global": {}
+    },
+    "c-zamora-chinchipe": {
+        "nombre": "Coop Zamora Chinchipe",
+        "telefono_gerencia": "",
+        "redes": {
+            "facebook": "https://www.facebook.com/profile.php?id=100071151942123"
+        },
+        "rating_global": {}
+    },
+    "c-amazonas": {
+        "nombre": "Amazonas",
+        "telefono_gerencia": "(03) 274-0070",
+        "redes": {
+            "facebook": "https://www.facebook.com/cooptransportesamazonas?locale=es_LA"
+        },
+        "rating_global": {}
+    },
+    "c-flota-pelileo": {
+        "nombre": "Flota Pelileo",
+        "telefono_gerencia": [
+            "(03) 287-1787",
+            "099 161 4378"
+        ],
+        "redes": {
+            "facebook": "https://www.facebook.com/CooperativaFlotaPelileo?locale=es_LA",
+            "web": "https://flotapelileo.com.ec/"
+        },
+        "rating_global": {}
+    },
+    "c-imperial": {
+        "nombre": "Imperial",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-reina-mercedes": {
+        "nombre": "Reina Mercedes",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-kennedy": {
+        "nombre": "Kennedy",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-aloag": {
+        "nombre": "Coop Aloag",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-expreso-tulcan": {
+        "nombre": "Expreso Tulcán",
+        "telefono_gerencia": "0979434964",
+        "redes": {
+            "facebook": "https://www.facebook.com/expresotulcan2021#",
+            "instagram": "",
+            "web": "https://www.expresotulcan.com/",
+            "email": "info@expresotulcan.com"
+        },
+        "rating_global": {}
+    },
+    "c-pullman-carchi": {
+        "nombre": "Pullman Carchi",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-expreso-turismo": {
+        "nombre": "Expreso Turismo",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-velotax": {
+        "nombre": "Velotax",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-flor-valle": {
+        "nombre": "Flor del Valle",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-tax-gacela": {
+        "nombre": "Tax Gacela",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-loja-internacional": {
+        "nombre": "Loja Internacional",
+        "telefono_gerencia": "+593 99 338 5138",
+        "redes": {
+            "facebook": "https://www.facebook.com/CoopLoja",
+            "instagram": "https://www.instagram.com/cooploja",
+            "web": "https://cooperativaloja.com.ec"
+        },
+        "rating_global": {}
+    },
+    "c-carlos-aray": {
+        "nombre": "Carlos Aray",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-coactur": {
+        "nombre": "Coactur",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-panamericana": {
+        "nombre": "Panamericana",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-flota-imbabura": {
+        "nombre": "Flota Imbabura",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-transporte-ecuador": {
+        "nombre": "Transporte Ecuador",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-reina-del-camino": {
+        "nombre": "Reina del Camino",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-vencedores": {
+        "nombre": "Vencedores",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-san-cristobal": {
+        "nombre": "San Cristóbal",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-esmeraldas": {
+        "nombre": "Coop Esmeraldas",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-aerotaxi": {
+        "nombre": "Aerotaxi",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-occidentales": {
+        "nombre": "Occidentales",
+        "telefono_gerencia": "099 238 9056",
+        "redes": {
+            "web": "https://occidentales.ec/",
+            "facebook": "https://www.facebook.com/transportes.occidentales",
+            "instagram": "https://www.instagram.com/transportesoccidentales/"
+        },
+        "rating_global": {}
+    },
+    "c-rutas-orenses": {
+        "nombre": "Rutas Orenses",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-taca": {
+        "nombre": "Coop Andina TACA",
+        "telefono_gerencia": "",
+        "redes": {
+            "web": "https://tacaandina.com"
+        },
+        "rating_global": {}
+    },
+    "c-alausi": {
+        "nombre": "Coop Alausí",
+        "telefono_gerencia": "0980911803",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-transportes-rircay": {
+        "nombre": "Coop Rircay",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-flota-manabita": {
+        "nombre": "Coop Flota Manabita",
+        "telefono_gerencia": "097 957 5298",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-asotrial": {
+        "nombre": "Asotrial",
+        "telefono_gerencia": "03-2809451",
+        "redes": {
+            "email": "asotrial2016@gmail.com"
+        },
+        "rating_global": {}
+    },
+    "c-22-de-julio": {
+        "nombre": "22 de Julio",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-san-pedrito": {
+        "nombre": "San Pedrito",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    },
+    "c-trans-esmeraldas": {
+        "nombre": "Trans Esmeraldas",
+        "telefono_gerencia": "",
+        "redes": {},
+        "rating_global": {}
+    }
+}

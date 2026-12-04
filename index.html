@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta name="google-adsense-account" content="ca-pub-9471796670993449">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9471796670993449" crossorigin="anonymous"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busvas - Horarios y rutas de buses en Ecuador</title>
+    <script>
+        window.BUSVAS_ASSET_VERSION = '20261203-piloto';
+        // Autodefensa contra Service Worker/cache viejo: si la version
+        // cambio desde la ultima visita, limpia YA los Service Workers y
+        // Cache Storage, sin depender de un fetch de chequeo que un SW
+        // viejo (cache-first) podria interceptar y devolver stale.
+        try {
+            var __bvKey = "busvas_deployed_version";
+            var __bvLast = localStorage.getItem(__bvKey);
+            if (__bvLast !== window.BUSVAS_ASSET_VERSION) {
+                if ("caches" in window) {
+                    caches.keys().then(function (keys) { keys.forEach(function (k) { caches.delete(k); }); });
+                }
+                if ("serviceWorker" in navigator) {
+                    navigator.serviceWorker.getRegistrations().then(function (regs) {
+                        regs.forEach(function (r) { r.unregister(); });
+                    });
+                }
+                localStorage.setItem(__bvKey, window.BUSVAS_ASSET_VERSION);
+            }
+        } catch (e) { /* localStorage/caches pueden no estar disponibles */ }
+    </script>
+    <script defer src="js/core/versioning.js?v=20261203-piloto"></script>
+    <script defer src="js/core/third-party-loader.js?v=20261203-piloto"></script>
+    <!-- ICONOS Y ESTILOS -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=20261203-piloto">
+    <link rel="stylesheet" href="styles/features/panico.css?v=20261203-piloto">
+    <link rel="stylesheet" href="styles/layout/header.css?v=20261203-piloto">
+    <link rel="stylesheet" href="styles/features/ads.css?v=20261203-piloto">
+    <link rel="stylesheet" href="styles/layout/footer.css?v=20261203-piloto">
+    <link rel="stylesheet" href="styles/features/favoritos.css?v=20261203-piloto">
+    <link rel="stylesheet" href="styles/features/share.css?v=20261203-piloto">
+    <link rel="stylesheet" href="styles/features/search.css?v=20261203-piloto">
+    <link rel="stylesheet" href="styles/features/viajero.css?v=20261203-piloto">
+    <link rel="stylesheet" href="styles/features/noticias.css?v=20261203-piloto">
+    <link rel="stylesheet" href="styles/features/pwa-install.css?v=20261203-piloto">
+    <link rel="stylesheet" href="styles/features/cookie-consent.css?v=20261203-piloto">
+    <link rel="stylesheet" href="styles/features/seo-dir.css?v=20261203-piloto">
+    <!-- ESTILOS PARA AVISO LEGAL -->
+    <style>
+        .footer-legal {
+            grid-column: 1 / -1;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #a0a0a0;
+            border-top: 1px solid #3a3a3a;
+            padding-top: 15px;
+            margin-top: 20px;
+        }
+
+        .footer-legal p {
+            margin: 5px 10px;
+            line-height: 1.5;
+        }
+    </style>
+    <!-- FAVICON Y META -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/logos/apple-touch-icon.png?v=20261203-piloto">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/logos/favicon-32x32.png?v=20261203-piloto">
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/logos/favicon-16x16.png?v=20261203-piloto">
+    <link rel="manifest" href="/img/logos/site.webmanifest?v=20261203-piloto">
+    <meta name="theme-color" content="#234f9e">
+    <meta name="description"
+        content="✅ Horarios de buses en Ecuador 2025 🚌. Consulta rutas, precios y terminales de todas las cooperativas. Información verificada y en tiempo real.">
+    <meta name="keywords"
+        content="horarios buses Ecuador, rutas buses Ecuador, terminal terrestre Quito, Guayaquil buses, cooperativas de transporte Ecuador">
+    <link rel="canonical" href="https://busvas.com/">
+    <meta name="robots" content="index, follow">
+    <link rel="stylesheet" href="styles/features/mapa.css?v=20261203-piloto">
+    <link rel="stylesheet" href="styles/pages/taxivas.css?v=20261203-piloto">
+    <meta http-equiv="Permissions-Policy" content="accelerometer=(self)">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://busvas.com/#website",
+          "url": "https://busvas.com/",
+          "name": "Busvas",
+          "description": "Guía de horarios y rutas de buses interprovinciales en Ecuador",
+          "inLanguage": "es",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://busvas.com/?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://busvas.com/#organization",
+          "name": "Busvas",
+          "url": "https://busvas.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://busvas.com/img/logos/busvasLogo2.png"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "email": "busvasvos@gmail.com",
+            "contactType": "customer support",
+            "availableLanguage": "Spanish"
+          },
+          "sameAs": []
+        }
+      ]
+    }
+    </script>
+<link rel="stylesheet" href="/styles/features/pilot.css">
+<script defer src="/js/core/route-domain.js"></script>
+<script defer src="/js/features/pilot.js"></script>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KRDV7FXT" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- MODAL FAVORITOS -->
+    <div id="favorite-routes-modal" class="favorite-modal minimized">
+        <div class="favorite-modal-header">
+            <span class="favorite-modal-title"><i class="fas fa-star"></i> Rutas guardadas</span>
+            <button id="toggle-favorite-modal" class="favorite-modal-close">
+                <i class="fas fa-chevron-down"></i>
+            </button>
+        </div>
+        <div id="favorite-routes-list" class="favorite-routes-list"></div>
+    </div>
+
+    <!-- MODAL DE BÚSQUEDA -->
+    <div id="search-modal" class="search-modal">
+        <div class="search-modal-content">
+            <button class="search-modal-close" aria-label="Cerrar">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2><i class="fas fa-search-location"></i> Bienvenido a Busvas</h2>
+            <div id="search-modal-intro" class="search-modal-intro" aria-label="Contexto de Busvas">
+                <h3 class="search-modal-intro-title">BUSVAS reúne rutas, terminales y cooperativas en un solo lugar.</h3>
+                <p class="search-modal-intro-text"><strong>BUSVAS</strong> te ayuda a ubicar opciones de viaje terrestre entre ciudades sin tener que revisar varias páginas por separado.</p>
+            </div>
+            <div class="search-fields">
+                <div class="search-field">
+                    <label for="search-origin">¿Dónde estás?</label>
+                    <input type="text" id="search-origin" placeholder="Ciudad de origen">
+                </div>
+                <div class="search-field">
+                    <label for="search-dest">¿Dónde quieres ir?</label>
+                    <input type="text" id="search-dest" placeholder="Ciudad de destino">
+                </div>
+            </div>
+            <div id="search-history" class="search-history">
+                <p class="search-history-title">Búsquedas recientes</p>
+                <div id="search-history-list" class="search-history-list"></div>
+            </div>
+            <button id="search-btn-modal" class="search-btn-modal">Buscar</button>
+        </div>
+    </div>
+    <div id="search-modal-overlay" class="search-modal-overlay"></div>
+    <div id="search-processing-overlay" class="search-processing-overlay" aria-hidden="true">
+        <div class="search-processing-dialog" role="status" aria-live="polite" aria-modal="true" tabindex="-1">
+            <div class="search-processing-spinner" aria-hidden="true"></div>
+            <p class="search-processing-title">Buscando rutas disponibles</p>
+            <p id="search-processing-status" class="search-processing-status">Preparando la consulta...</p>
+            <p id="search-processing-meta" class="search-processing-meta">Mientras tanto puedes ver el contexto en segundo plano, pero la interfaz queda bloqueada hasta terminar.</p>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" data-home-url="/index.html" data-back-mode="spa" data-logo-mode="spa-home" data-sidebar-mode="vlog">
+        <div class="navbar-side navbar-side--start">
+            <button id="back-btn" class="back-btn back-btn--hidden" aria-label="Retroceder" type="button">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            <button id="taxi-btn" class="taxi-btn" aria-label="Abrir TaxiVAS" type="button">
+                <i class="fas fa-taxi"></i>
+            </button>
+        </div>
+        <div class="logo">
+            <a href="/index.html" id="logo-link">
+                <img class="img-logo" src="/img/logos/busvasLogo2.png" alt="Busvas Logo" width="755" height="158" decoding="async" fetchpriority="high">
+            </a>
+        </div>
+        <div class="navbar-side navbar-side--end">
+            <button id="search-btn" class="search-btn" aria-label="Buscar" type="button">
+                <i class="fas fa-search"></i>
+            </button>
+            <button class="sidebar-toggle" aria-label="Abrir vlog de viajeros" type="button">
+                <i class="fas fa-newspaper"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- BREADCRUMBS -->
+    <div class="path-bar">
+        <button id="btn-home" class="path-btn active">
+            <i class="fas fa-home"></i> Inicio
+        </button>
+        <span class="path-separator">></span>
+        <button id="btn-province" class="path-btn" disabled>
+            Provincia
+        </button>
+        <span class="path-separator">></span>
+        <button id="btn-terminal" class="path-btn" disabled>
+            Terminal
+        </button>
+    </div>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <!-- CONTENEDOR DE NOTICIAS EN SIDEBAR -->
+        <section id="noticias-section" class="noticias-section">
+            <div class="noticias-header">
+                <span class="noticias-icon"><i class="fas fa-newspaper"></i></span>
+                <span class="noticias-title-text">Vlog de los Viajeros</span>
+                <button class="close-sidebar" aria-label="Cerrar sidebar">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="noticias-medios">
+                <div class="noticias-medios-title">Medios digitales recomendados</div>
+                <div class="noticias-medios-row">
+                    <a href="https://www.instagram.com/bnperiodismo/?hl=es" class="noticias-medio" target="_blank"
+                        rel="noopener">
+                        <img src="/img/bn.png" alt="Medio 1" class="noticias-medio-img" width="64" height="64" loading="lazy" decoding="async" />
+                    </a>
+                    <a href="https://www.instagram.com/tvo.anuestroestilo/?hl=es" class="noticias-medio" target="_blank"
+                        rel="noopener">
+                        <img src="/img/tvo.png" alt="Medio 2" class="noticias-medio-img" width="64" height="64" loading="lazy" decoding="async" />
+                    </a>
+                    <a href="https://www.instagram.com/llamingoec_oficial/?hl=es" class="noticias-medio" target="_blank"
+                        rel="noopener">
+                        <img src="/img/llamingo.png" alt="Medio 3" class="noticias-medio-img" width="64" height="64" loading="lazy" decoding="async" />
+                    </a>
+                    <a href="https://www.instagram.com/radiopichinchamultimedios/?hl=es" class="noticias-medio"
+                        target="_blank" rel="noopener">
+                        <img src="/img/rp.png" alt="Medio 4" class="noticias-medio-img" width="64" height="64" loading="lazy" decoding="async" />
+                    </a>
+                </div>
+            </div>
+            <div id="noticias-list" class="noticias-list">
+                <!-- Aquí se insertarán los bloques de noticias dinámicamente -->
+            </div>
+        </section>
+
+    </aside>
+    <div class="sidebar-overlay"></div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content">
+        <div id="spa-static-adzone" class="spa-static-adzone spa-static-adzone--top"
+            aria-label="Zona de publicidad fija">
+            <div id="global-ads-container" class="ads-container ads-container--static"></div>
+        </div>
+
+        <!-- HOME: PROVINCIAS -->
+        <section id="home-section" class="section active-section">
+            <div class="header-home">
+                <div class="header-home-copy">
+                    <p class="header-home-kicker">Planifica tu viaje terrestre</p>
+                    <h2><i class="fas fa-map-marked-alt"></i> Seleccione su provincia</h2>
+                    <p class="header-home-summary">Empieza por provincia para ver terminales y cooperativas, o usa la búsqueda si ya conoces el origen y destino.</p>
+                </div>
+                <div class="header-home-actions">
+                    <button id="home-search-btn" class="home-search-btn" type="button">
+                        <i class="fas fa-search-location" aria-hidden="true"></i>
+                        <span>Buscar ruta</span>
+                    </button>
+                    <button id="btn-mapa" class="btn-mapa" type="button">Mapa</button>
+                    <button id="panic-button" class="panic-button" type="button" title="Botón de ayuda rápida" aria-label="Ayuda rápida">
+                        <span class="panic-button__icon"><i class="fas fa-exclamation"></i></span>
+                    </button>
+                </div>
+            </div>
+            <div class="container-home">
+                <div id="province-grid" class="card-grid"></div>
+
+                <div class="container-mapa">
+                    <div class="mapa-svg-wrapper">
+                        <div id="svg-container">
+                            Cargando mapa auténtico de Ecuador...
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+                <div id="vlog-home-host" class="vlog-rail-host" hidden></div>
+        </section>
+
+        <!-- TERMINALES -->
+        <section id="terminal-section" class="section">
+            <h2><i class="fas fa-bus-alt"></i> Terminales en <span id="current-province-name"></span></h2>
+            <p id="terminal-empty-state" class="empty-state">
+            </p>
+            <div id="terminal-grid" class="card-grid"></div>
+            <div id="vlog-terminal-host" class="vlog-rail-host" hidden></div>
+            <div id="viajero-terminal-host" class="viajero-host"></div>
+            <div id="featured-section" class="section">
+                <h2><i class="fas fa-trophy"></i> Cooperativas Destacadas</h2>
+                <div class="featured-description">
+                    <p>Las mejores cooperativas en rutas entre ciudades principales:</p>
+                </div>
+                <div id="featured-cooperatives" class="featured-grid"></div>
+            </div>
+        </section>
+
+        <!-- COOPERATIVAS -->
+        <section id="cooperative-section" class="section">
+            <div class="header-container">
+                <h2 class="header-title">
+                    <i class="fas fa-route"></i>
+                    Rutas desde <span id="current-terminal-name"></span>
+                </h2>
+                <button id="btn-horas" class="hours-view-btn" type="button">por horas</button>
+                <button id="btn-urbano" class="urbano-view-btn" type="button">URBANO</button>
+                <button id="toggle-all" class="toggle-all-btn" type="button">+</button>
+            </div>
+            <p id="cooperative-empty-state" class="empty-state"></p>
+
+            <div id="cooperative-container" class="cooperative-grid"></div>
+
+            <div id="urbano-container" class="cooperative-grid" style="display:none;"></div>
+            <div id="vlog-cooperative-host" class="vlog-rail-host" hidden></div>
+            <div id="viajero-cooperative-host" class="viajero-host"></div>
+        </section>
+
+        <section id="taxivas-section" class="section">
+            <div id="taxivas-ads" class="ads-container"></div>
+            <h2 class="main-title"><i class="fas fa-taxi"></i> Transporte puerta a puerta</h2>
+            <p id="taxivas-empty-state" class="empty-state">Cargando opciones de TaxiVAS...</p>
+            <div class="taxi-empresas-container" id="taxi-empresas-cards"></div>
+            <div class="home-intro">
+                <p><strong>TaxiVAS</strong> reúne servicios de transporte puerta a puerta para viajes dentro del país.</p>
+                <ul>
+                    <li>Empresas con rutas y destinos disponibles.</li>
+                    <li>Información referencial sujeta a cambios.</li>
+                    <li>Contactos y enlaces oficiales cuando existan.</li>
+                </ul>
+            </div>
+        </section>
+
+        <div id="spa-static-under-sections" class="spa-static-under-sections">
+            <div class="home-support-grid">
+                <section id="spa-static-home-intro" class="spa-static-home-intro home-support-card"
+                    aria-labelledby="home-support-title">
+                    <div id="home-static-intro" class="home-intro">
+                        <p class="home-support-kicker">Guia rapida antes de viajar</p>
+                        <h3 id="home-support-title" class="home-support-title">Busvas organiza rutas, terminales y
+                            cooperativas en un flujo mas claro.</h3>
+                        <p class="home-support-lead"><strong>Busvas</strong> te ayuda a pasar de provincia a terminal y
+                            luego a cooperativa sin tener que abrir varias paginas o buscar datos por separado.</p>
+                        <ul class="home-support-list">
+                            <li>Consulta rutas y horarios interprovinciales desde una sola vista.</li>
+                            <li>Compara terminales, destinos y cooperativas antes de elegir.</li>
+                            <li>Encuentra referencias operativas y enlaces oficiales cuando existan.</li>
+                            <li>Usa la busqueda si ya conoces origen y destino, o entra por provincia si aun estas
+                                explorando.</li>
+                        </ul>
+                        <p class="home-intro-note home-support-note">La informacion sigue siendo referencial: si ves
+                            datos desactualizados, puedes avisarnos desde el pie de pagina.</p>
+                    </div>
+                </section>
+                <aside class="home-support-rail" aria-label="Espacios informativos y publicitarios">
+                    <div id="spa-static-adsense-zone" class="spa-static-adsense-zone home-support-adcard"
+                        aria-label="Zona de publicidad Google">
+                        <p class="home-support-label">Publicidad Google</p>
+                        <div id="adsense-global-slot" class="adsense-slot" aria-label="Publicidad"></div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- TOOLTIP -->
+    <div id="tooltip" class="tooltip"></div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-description">
+                <p>
+                    Busvas.com es la guía de rutas y horarios de buses interprovinciales en Ecuador. Encuentra
+                    información actualizada de terminales, cooperativas, destinos y servicios de transporte terrestre.
+                    ¡Viaja informado y seguro!
+                </p>
+            </div>
+            <div class="footer-help">
+                <p>¿No hay el horario que buscas?<br>
+                    ¿Tienes información de los horarios?</p>
+
+                <div class="footer-contact">
+                    <span>
+                        <a href="mailto:busvasvos@gmail.com">
+                            <i class="fas fa-envelope"></i> busvasvos@gmail.com
+                        </a>
+                    </span>
+                    <!-- <span>
+                    <a href="https://wa.me/593991194932" target="_blank" rel="noopener">
+                        <i class="fas fa-phone"></i> +593 99 1194 932
+                    </a>
+                </span>
+                -->
+                </div>
+                <div class="footer-links">
+                    <a href="paginas/guia-viaje-ecuador.html">Guía de viaje</a>
+                    <span class="footer-links-sep">•</span>
+                    <a href="paginas/privacidad.html">Política de privacidad</a>
+                    <span class="footer-links-sep">•</span>
+                    <a href="paginas/terminos.html">Términos de uso</a>
+                    <span class="footer-links-sep">•</span>
+                    <a href="paginas/disclaimer.html">Aviso legal</a>
+                <span class="footer-links-sep">•</span>
+                <a href="paginas/acerca.html">Acerca de</a>
+                    <span class="footer-links-sep">•</span>
+                    <a href="paginas/contacto.html">Contacto</a>
+                </div>
+                <div class="footer-legal">
+                    <p>busvas.com es un directorio de información. Los horarios, precios y rutas son propiedad de cada
+                        empresa de transporte. Para la información más precisa y actualizada, consulte siempre la página
+                        web
+                        oficial de la empresa.</p>
+                    <p>busvas.com no se hace responsable por cambios en los horarios, precios o rutas que no hayan sido
+                        comunicados por las empresas.</p>
+                </div>
+                <div class="footer-copy">
+                    &copy; 2025 Busvas. Todos los derechos reservados.
+                </div>
+            </div>
+    
+        <div class="seo-footer-text">
+            <p>Terminales de buses interprovinciales en Ecuador con página propia:
+            <a class="seo-prov-link" href="paginas/terminales/riobamba.html" data-pid="p-chimborazo" data-tid="t-riobamba">Riobamba</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/guaranda.html" data-pid="p-bolivar" data-tid="t-guaranda">Guaranda</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/quito-quitumbe.html" data-pid="p-pichincha" data-tid="t-quitumbe">Quito Sur Quitumbe</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/quito-carcelen.html" data-pid="p-pichincha" data-tid="t-carcelen">Quito Norte Carcelén</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/santo-domingo.html" data-pid="p-santo-domingo-tsachilas" data-tid="t-santo-domingo">Santo Domingo</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/guayaquil.html" data-pid="p-guayas" data-tid="t-guayaquil">Guayaquil</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/ambato.html" data-pid="p-tungurahua" data-tid="t-ambato-sur">Ambato</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/banos-agua-santa.html" data-pid="p-tungurahua" data-tid="t-banos-agua-santa">Baños de Agua Santa</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/macas.html" data-pid="p-morona" data-tid="t-macas">Macas</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/lago-agrio.html" data-pid="p-sucumbios" data-tid="t-lago-agrio">Lago Agrio</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/yantzaza.html" data-pid="p-zamora-chinchipe" data-tid="t-yantzaza">Yantzaza</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/zamora.html" data-pid="p-zamora-chinchipe" data-tid="t-zamora">Zamora</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/loja.html" data-pid="p-loja" data-tid="t-loja">Loja</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/cuenca.html" data-pid="p-azuay" data-tid="t-cuenca">Cuenca</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/azogues.html" data-pid="p-canar" data-tid="t-azogues">Azogues</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/ciudad-esmeraldas.html" data-pid="p-esmeraldas" data-tid="t-ciudad-esmeraldas">Esmeraldas</a> ·
+            <a class="seo-prov-link" href="paginas/terminales/ibarra.html" data-pid="p-imbabura" data-tid="t-ibarra">Ibarra</a></p>
+        </div>
+    </footer>
+
+    <!-- COOKIE CONSENT BANNER -->
+    <div id="cookie-consent-banner" class="cookie-consent" role="dialog" aria-label="Aviso de cookies" style="display:none">
+        <p class="cookie-consent__text">Usamos cookies propias y de Google AdSense para analizar el tráfico y mostrar publicidad relevante. <a href="paginas/privacidad.html">Política de privacidad</a></p>
+        <div class="cookie-consent__actions">
+            <button id="cookie-accept-btn" class="cookie-consent__accept" type="button">Aceptar</button>
+            <button id="cookie-reject-btn" class="cookie-consent__reject" type="button">Solo esenciales</button>
+        </div>
+    </div>
+
+    <!-- PWA INSTALL BANNER -->
+    <div id="pwa-install-banner" class="pwa-banner" role="complementary" aria-label="Instalar aplicación">
+        <div class="pwa-banner__icon">
+            <img src="/img/logos/android-chrome-192x192.png" alt="Busvas" width="32" height="32" loading="lazy">
+        </div>
+        <div class="pwa-banner__text">
+            <p class="pwa-banner__title">Instala Busvas como app</p>
+            <p class="pwa-banner__subtitle">Sin publicidad en la barra · acceso directo desde tu pantalla</p>
+        </div>
+        <button id="pwa-install-btn" class="pwa-banner__install" type="button">Instalar</button>
+        <button id="pwa-install-close" class="pwa-banner__close" type="button" aria-label="Cerrar">&#x2715;</button>
+    </div>
+    <button id="pwa-install-fab" class="pwa-fab" type="button" aria-label="Instalar Busvas como app">
+        <span class="pwa-fab__icon"><i class="fas fa-download"></i></span>
+        <span>Instalar app</span>
+    </button>
+
+    <!-- SCRIPTS: ORDEN CORRECTO -->
+    <script defer src="js/core/auxiliar.js?v=20261203-piloto"></script>
+    <script defer src="js/core/feature-loader.js?v=20261203-piloto"></script>
+    <script defer src="script.js?v=20261203-piloto"></script>
+    <script defer src="js/features/panico.js?v=20261203-piloto"></script>
+    <script defer src="js/features/share.js?v=20261203-piloto"></script>
+    <script defer src="js/layout/header.js?v=20261203-piloto"></script>
+    <script defer src="js/features/modif.js?v=20261203-piloto"></script>
+    <!-- Eliminado bloque window.__registerImpl('selectProvince', ...) para evitar conflicto con script.js -->
+    <script defer src="js/features/pwa-install.js?v=20261203-piloto"></script>
+    <script defer src="js/features/cookie-consent.js?v=20261203-piloto"></script>
+
+    <script>
+    document.addEventListener('click', function(e) {
+        var a = e.target.closest && e.target.closest('.seo-prov-link');
+        if (!a) return;
+        e.preventDefault();
+        var pid = a.dataset.pid, tid = a.dataset.tid;
+        function go() {
+            var provs = (window.appData && window.appData.provincias) || [];
+            var province = provs.find(function(p) { return p.id === pid; });
+            if (!province || typeof window.selectProvince !== 'function') return;
+            Promise.resolve(window.selectProvince(province)).then(function() {
+                if (!tid || typeof window.selectTerminal !== 'function') return;
+                var cur = (window.appData && window.appData.currentProvince) || province;
+                var terminal = (cur.terminales || []).find(function(t) { return t.id === tid; });
+                if (terminal) window.selectTerminal(terminal);
+            });
+        }
+        typeof window.ensureBusvasFullData === 'function'
+            ? window.ensureBusvasFullData().then(go).catch(go) : go();
+    });
+    </script>
+</body>
+
+</html>

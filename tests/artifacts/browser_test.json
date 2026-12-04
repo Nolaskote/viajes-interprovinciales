@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "viewport": [
+    390,
+    844
+  ],
+  "browser": "158.0.4370.45",
+  "width": {
+    "scroll": 390,
+    "viewport": 390
+  },
+  "count": 6,
+  "reloadCount": 6,
+  "reverse": 1,
+  "backText": "Santo Domingo → Riobamba",
+  "restoredUrl": "http://127.0.0.1:8767/#consulta?origen=RIOBAMBA&destino=QU%C3%8DTO",
+  "errors": []
+}

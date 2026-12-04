@@ -1,0 +1,380 @@
+{
+    "ads": [
+        {
+            "id": "ad-optica",
+            "imagen": "/img/anuncios/banner-optica.png",
+            "link": "https://www.instagram.com/hv.opticas/",
+            "platform": "instagram"
+        },
+        {
+            "id": "ad-silva",
+            "imagen": "/img/anuncios/banner-silva.png",
+            "link": "https://www.facebook.com/LilianaSilvaGaleas?locale=es_LA",
+            "platform": "facebook"
+        },
+        {
+            "id": "ad-ofi",
+            "imagen": "/img/anuncios/banner-ofi.png?v=20241001",
+            "link": "https://www.facebook.com/ofisolucionesintegrales?locale=es_LA",
+            "platform": "facebook"
+        },
+        {
+            "id": "ad-kc",
+            "imagen": "/img/anuncios/banner-kc.png?v=20241001",
+            "link": "https://www.instagram.com/kevincamachomusic/",
+            "platform": "instagram"
+        },
+        {
+            "id": "ad-bambuka",
+            "imagen": "/img/anuncios/banner-bambuka.png?v=20241001",
+            "link": "https://bambuka.busvas.com/",
+            "platform": "instagram"
+        },
+        {
+            "id": "ad-anita",
+            "imagen": "/img/anuncios/banner-anita.png?v=20241001",
+            "link": "https://maps.app.goo.gl/JWjWiWVEeCrZhn5m9",
+            "platform": "maps"
+        },
+        {
+            "id": "ad-tvo",
+            "imagen": "/img/anuncios/banner-tvo.png?v=20241001",
+            "link": "https://www.facebook.com/Tvoanuestroestilo",
+            "platform": "facebook"
+        },
+        {
+            "id": "ad-armas",
+            "imagen": "/img/anuncios/banner-armas.png?v=20241001",
+            "link": "https://www.instagram.com/armasfilms_/?hl=es",
+            "platform": "instagram"
+        },
+        {
+            "id": "ad-chingu",
+            "imagen": "/img/anuncios/banner-chingu.png?v=20241001",
+            "link": "https://www.instagram.com/chingu_market.ec/?hl=es",
+            "platform": "instagram"
+        },
+        {
+            "id": "ad-curvi",
+            "imagen": "/img/anuncios/banner-curvi.png?v=20241001",
+            "link": "https://www.instagram.com/curvy_closettt/?hl=es",
+            "platform": "instagram"
+        },
+        {
+            "id": "ad-croster",
+            "imagen": "/img/anuncios/banner-croster.png?v=20241001",
+            "link": "https://www.instagram.com/croster.yantzaza/?hl=es",
+            "platform": "instagram"
+        },
+        {
+            "id": "ad-sanku",
+            "imagen": "/img/anuncios/banner-sanku.png?v=20241001",
+            "link": "https://www.instagram.com/sankufoods/?hl=es",
+            "platform": "instagram"
+        },
+        {
+            "id": "ad-bubble-1",
+            "imagen": "/img/anuncios/banner-bubble-1.png?v=20241001",
+            "link": "https://www.instagram.com/bubbleplanetrbba",
+            "platform": "instagram"
+        },
+        {
+            "id": "ad-conduespoch",
+            "imagen": "/img/anuncios/banner-conduespoch.png?v=20241001",
+            "link": "https://wa.me/5930983384007?text=Hola%2C%20vi%20su%20anuncio%20en%20Busvas%20y%20me%20interesa%20obtener%20m%C3%A1s%20informaci%C3%B3n",
+            "platform": "whatsapp",
+            "whatsapp": "0983384007"
+        },
+        {
+            "id": "ad-up",
+            "imagen": "/img/anuncios/banner-up.png",
+            "link": "https://www.instagram.com/up.espoch",
+            "platform": "instagram"
+        },
+        {
+            "id": "ad-sancho",
+            "imagen": "/img/anuncios/banner-sancho-panza.png?v=20241001",
+            "link": "https://www.instagram.com/sanchopanzacocinaartesanal/",
+            "platform": "instagram"
+        },
+        {
+            "id": "ad-elite",
+            "imagen": "/img/anuncios/banner-elite.gif?v=20241001",
+            "link": "https://www.facebook.com/elitecommerceriobamba?rdid=MRWjY1H5DBoYYXbA&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CghDxdbMh%2F",
+            "platform": "facebook"
+        },
+        {
+            "id": "ad-sl",
+            "imagen": "/img/anuncios/banner-sweetlove.png?v=20241001",
+            "link": "https://www.instagram.com/sweetlove.esm/",
+            "platform": "instagram"
+        },
+        {
+            "id": "ad-franco",
+            "imagen": "/img/anuncios/banner-franco.png?v=20241001",
+            "link": "https://wa.me/593978844512?text=Estoy%20interesado...",
+            "platform": "whatsapp",
+            "whatsapp": "0978844512"
+        },
+        {
+            "id": "ad-jukai",
+            "imagen": "/img/anuncios/banner-jukai.png",
+            "link": "https://www.instagram.com/jukai_healthy/",
+            "platform": "instagram"
+        },
+        {
+            "id": "ad-ivanlucio",
+            "imagen": "/img/anuncios/banner-ivanlucio.png",
+            "link": "https://ivanlucio.com",
+            "platform": "web"
+        },
+        {
+            "id": "ad-davidlopez",
+            "imagen": "/img/anuncios/banner-davidlopez.png",
+            "link": "",
+            "platform": "web"
+        },
+        {
+            "id": "ad-suquisupa",
+            "imagen": "/img/anuncios/banner-suquisupa.png",
+            "link": "",
+            "platform": "web"
+        }
+    ],
+    "placements": {
+        "home": [
+            "ad-davidlopez",
+            "ad-suquisupa",
+            "ad-optica"
+        ],
+        "taxivas": [
+            "ad-sancho"
+        ],
+        "provincias": {
+            "p-chimborazo": {
+                "ads": [
+                    "ad-optica"
+                ],
+                "terminales": {
+                    "t-riobamba": [
+                        "ad-optica"
+                    ]
+                }
+            },
+            "p-santo-domingo-tsachilas": {
+                "ads": [
+                    "ad-silva",
+                    "ad-tvo"
+                ],
+                "terminales": {
+                    "t-santo-domingo": [
+                        "ad-silva"
+                    ]
+                }
+            },
+            "p-bolivar": {
+                "ads": [
+                    "ad-ivanlucio"
+                ],
+                "terminales": {
+                    "t-guaranda": [
+                        "ad-ivanlucio"
+                    ]
+                }
+            },
+            "p-pichincha": {
+                "ads": [],
+                "terminales": {
+                    "t-quitumbe": [],
+                    "t-carcelen": [],
+                    "t-san-miguel-bancos": []
+                }
+            },
+            "p-zamora-chinchipe": {
+                "ads": [
+                    "ad-suquisupa",
+                    "ad-sanku",
+                    "ad-croster"
+                ],
+                "terminales": {
+                    "t-yantzaza": [
+                        "ad-suquisupa",
+                        "ad-croster"
+                    ],
+                    "t-zamora": [
+                        "ad-suquisupa",
+                        "ad-sanku"
+                    ],
+                    "t-el-pangui": [
+                        "ad-suquisupa",
+                        "ad-sanku"
+                    ]
+                }
+            },
+            "p-guayas": {
+                "ads": [
+                    "ad-kc"
+                ],
+                "terminales": {
+                    "t-guayaquil": [
+                        "ad-kc"
+                    ]
+                }
+            },
+            "p-morona": {
+                "ads": [
+                    "ad-sanku"
+                ],
+                "terminales": {
+                    "t-macas": [
+                        "ad-sanku"
+                    ]
+                }
+            },
+            "p-tungurahua": {
+                "ads": [
+                    "ad-armas"
+                ],
+                "terminales": {
+                    "t-ambato-sur": [
+                        "ad-armas"
+                    ],
+                    "t-banos-agua-santa": [
+                        "ad-armas"
+                    ],
+                    "t-ambato-ingahurco": []
+                }
+            },
+            "p-sucumbios": {
+                "ads": [
+                    "ad-sanku"
+                ],
+                "terminales": {
+                    "t-lago-agrio": [
+                        "ad-sanku"
+                    ]
+                }
+            },
+            "p-napo": {
+                "ads": [
+                    "ad-curvi",
+                    "ad-chingu"
+                ],
+                "terminales": {
+                    "t-tena": [
+                        "ad-curvi",
+                        "ad-chingu"
+                    ]
+                }
+            },
+            "p-esmeraldas": {
+                "ads": [
+                    "ad-sl"
+                ],
+                "terminales": {
+                    "t-ciudad-esmeraldas": [
+                        "ad-sl"
+                    ]
+                }
+            },
+            "p-imbabura": {
+                "ads": [],
+                "terminales": {
+                    "t-ibarra": []
+                }
+            },
+            "p-loja": {
+                "ads": [
+                    "ad-jukai"
+                ],
+                "terminales": {
+                    "t-loja": [
+                        "ad-jukai"
+                    ]
+                }
+            },
+            "p-pastaza": {
+                "ads": [
+                    "ad-sanku"
+                ],
+                "terminales": {
+                    "t-puyo": [
+                        "ad-sanku"
+                    ]
+                }
+            },
+            "p-orellana": {
+                "ads": [
+                    "ad-sanku"
+                ],
+                "terminales": {
+                    "t-el-coca": [
+                        "ad-sanku"
+                    ]
+                }
+            },
+            "p-carchi": {
+                "ads": [],
+                "terminales": {
+                    "t-tulcan": []
+                }
+            },
+            "p-santa-elena": {
+                "ads": [],
+                "terminales": {
+                    "t-santa-elena": []
+                }
+            },
+            "p-manabi": {
+                "ads": [],
+                "terminales": {
+                    "t-manta": [],
+                    "t-portoviejo": [],
+                    "t-chone": []
+                }
+            },
+            "p-oro": {
+                "ads": [],
+                "terminales": {
+                    "t-machala": []
+                }
+            },
+            "p-azuay": {
+                "ads": [
+                    "ad-davidlopez"
+                ],
+                "terminales": {
+                    "t-cuenca": [
+                        "ad-davidlopez"
+                    ]
+                }
+            },
+            "p-canar": {
+                "ads": [],
+                "terminales": {
+                    "t-azogues": []
+                }
+            },
+            "p-rios": {
+                "ads": [
+                    "ad-franco"
+                ],
+                "terminales": {
+                    "t-babahoyo": [],
+                    "t-quevedo": []
+                }
+            },
+            "p-cotopaxi": {
+                "ads": [],
+                "terminales": {
+                    "t-latacunga": []
+                }
+            }
+        },
+        "defaults": {
+            "ads": [
+                ""
+            ]
+        }
+    }
+}

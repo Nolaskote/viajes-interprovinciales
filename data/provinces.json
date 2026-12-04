@@ -1,0 +1,96 @@
+{
+  "provincias": [
+    {
+      "id": "p-chimborazo",
+      "nombre": "Chimborazo"
+    },
+    {
+      "id": "p-santo-domingo-tsachilas",
+      "nombre": "Sto Dgo de los Ts\u00e1chilas"
+    },
+    {
+      "id": "p-bolivar",
+      "nombre": "Bolivar"
+    },
+    {
+      "id": "p-pichincha",
+      "nombre": "Pichincha"
+    },
+    {
+      "id": "p-zamora-chinchipe",
+      "nombre": "Zamora Chinchipe"
+    },
+    {
+      "id": "p-guayas",
+      "nombre": "Guayas"
+    },
+    {
+      "id": "p-morona",
+      "nombre": "Morona Santiago"
+    },
+    {
+      "id": "p-tungurahua",
+      "nombre": "Tungurahua"
+    },
+    {
+      "id": "p-sucumbios",
+      "nombre": "Sucumbios"
+    },
+    {
+      "id": "p-napo",
+      "nombre": "Napo"
+    },
+    {
+      "id": "p-esmeraldas",
+      "nombre": "Esmeraldas"
+    },
+    {
+      "id": "p-imbabura",
+      "nombre": "Imbabura"
+    },
+    {
+      "id": "p-loja",
+      "nombre": "Loja"
+    },
+    {
+      "id": "p-pastaza",
+      "nombre": "Pastaza"
+    },
+    {
+      "id": "p-orellana",
+      "nombre": "Orellana"
+    },
+    {
+      "id": "p-carchi",
+      "nombre": "Carchi"
+    },
+    {
+      "id": "p-santa-elena",
+      "nombre": "Santa Elena"
+    },
+    {
+      "id": "p-manabi",
+      "nombre": "Manabi"
+    },
+    {
+      "id": "p-oro",
+      "nombre": "El Oro"
+    },
+    {
+      "id": "p-azuay",
+      "nombre": "Azuay"
+    },
+    {
+      "id": "p-canar",
+      "nombre": "Ca\u00f1ar"
+    },
+    {
+      "id": "p-rios",
+      "nombre": "Los R\u00edos"
+    },
+    {
+      "id": "p-cotopaxi",
+      "nombre": "Cotopaxi"
+    }
+  ]
+}

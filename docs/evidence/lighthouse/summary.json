@@ -1,0 +1,86 @@
+[
+  {
+    "run": 1,
+    "date": "2026-12-04T01:19:14.778Z",
+    "lighthouseVersion": "13.7.0",
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "formFactor": "mobile",
+    "scores": {
+      "performance": 57.99999999999999,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": 2921.6975,
+      "largest-contentful-paint": 10742.697499999998,
+      "total-blocking-time": 411,
+      "cumulative-layout-shift": 0,
+      "speed-index": 4050.993329615646
+    }
+  },
+  {
+    "run": 2,
+    "date": "2026-12-04T01:19:40.408Z",
+    "lighthouseVersion": "13.7.0",
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "formFactor": "mobile",
+    "scores": {
+      "performance": 60,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": 2918.3099999999995,
+      "largest-contentful-paint": 10165.278999999999,
+      "total-blocking-time": 370,
+      "cumulative-layout-shift": 0.001999590823496431,
+      "speed-index": 3853.6358258965497
+    }
+  },
+  {
+    "run": 3,
+    "date": "2026-12-04T01:20:04.001Z",
+    "lighthouseVersion": "13.7.0",
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "formFactor": "mobile",
+    "scores": {
+      "performance": 61,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": 2910.6375000000007,
+      "largest-contentful-paint": 10365.637500000003,
+      "total-blocking-time": 341,
+      "cumulative-layout-shift": 0,
+      "speed-index": 3846.4260096247626
+    }
+  }
+]

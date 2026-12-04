@@ -1,0 +1,31 @@
+/* Botón compartir dentro del modal de Rutas Guardadas */
+.favorite-share-btn {
+    background: none;
+    border: none;
+    padding: 0.18rem 0.22rem;
+    margin: 0;
+    cursor: pointer;
+    font-size: 0.82rem;
+    color: #25D366;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.favorite-share-btn:hover,
+.favorite-share-btn:focus-visible {
+    color: #128C7E;
+    transform: scale(1.2);
+    outline: none;
+}
+
+.favorite-share-btn--done {
+    color: #22c55e;
+}
+
+.favorite-share-btn i {
+    pointer-events: none;
+}
