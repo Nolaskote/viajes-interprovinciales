@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04T21:00:24.187Z",
+  "method": "Playwright móvil simulado; evento beforeinstallprompt inyectado para reproducir los avisos observados en Android real",
+  "checks": {
+    "initial": {
+      "cookieVisible": true,
+      "installBannerVisible": false,
+      "cookieButtonReachable": true
+    },
+    "installAfterConsent": true,
+    "noFloatingInstallOverResults": true,
+    "installAvailableAtHome": true,
+    "noFloatingInstallOverTerminals": true,
+    "noFloatingInstallOverSchedules": true
+  },
+  "passed": true
+}

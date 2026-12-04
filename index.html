@@ -9,7 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Busvas - Horarios y rutas de buses en Ecuador</title>
     <script>
-        window.BUSVAS_ASSET_VERSION = '20261204-android1';
+        window.BUSVAS_ASSET_VERSION = '20261204-android2';
         // Autodefensa contra Service Worker/cache viejo: si la version
         // cambio desde la ultima visita, limpia YA los Service Workers y
         // Cache Storage, sin depender de un fetch de chequeo que un SW
@@ -30,24 +30,24 @@
             }
         } catch (e) { /* localStorage/caches pueden no estar disponibles */ }
     </script>
-    <script defer src="js/core/versioning.js?v=20261204-android1"></script>
-    <script defer src="js/core/third-party-loader.js?v=20261204-android1"></script>
+    <script defer src="js/core/versioning.js?v=20261204-android2"></script>
+    <script defer src="js/core/third-party-loader.js?v=20261204-android2"></script>
     <!-- ICONOS Y ESTILOS -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=20261204-android1">
-    <link rel="stylesheet" href="styles/features/panico.css?v=20261204-android1">
-    <link rel="stylesheet" href="styles/layout/header.css?v=20261204-android1">
-    <link rel="stylesheet" href="styles/features/ads.css?v=20261204-android1">
-    <link rel="stylesheet" href="styles/layout/footer.css?v=20261204-android1">
-    <link rel="stylesheet" href="styles/features/favoritos.css?v=20261204-android1">
-    <link rel="stylesheet" href="styles/features/share.css?v=20261204-android1">
-    <link rel="stylesheet" href="styles/features/search.css?v=20261204-android1">
-    <link rel="stylesheet" href="styles/features/viajero.css?v=20261204-android1">
-    <link rel="stylesheet" href="styles/features/noticias.css?v=20261204-android1">
-    <link rel="stylesheet" href="styles/features/pwa-install.css?v=20261204-android1">
-    <link rel="stylesheet" href="styles/features/cookie-consent.css?v=20261204-android1">
-    <link rel="stylesheet" href="styles/features/seo-dir.css?v=20261204-android1">
+    <link rel="stylesheet" href="style.css?v=20261204-android2">
+    <link rel="stylesheet" href="styles/features/panico.css?v=20261204-android2">
+    <link rel="stylesheet" href="styles/layout/header.css?v=20261204-android2">
+    <link rel="stylesheet" href="styles/features/ads.css?v=20261204-android2">
+    <link rel="stylesheet" href="styles/layout/footer.css?v=20261204-android2">
+    <link rel="stylesheet" href="styles/features/favoritos.css?v=20261204-android2">
+    <link rel="stylesheet" href="styles/features/share.css?v=20261204-android2">
+    <link rel="stylesheet" href="styles/features/search.css?v=20261204-android2">
+    <link rel="stylesheet" href="styles/features/viajero.css?v=20261204-android2">
+    <link rel="stylesheet" href="styles/features/noticias.css?v=20261204-android2">
+    <link rel="stylesheet" href="styles/features/pwa-install.css?v=20261204-android2">
+    <link rel="stylesheet" href="styles/features/cookie-consent.css?v=20261204-android2">
+    <link rel="stylesheet" href="styles/features/seo-dir.css?v=20261204-android2">
     <!-- ESTILOS PARA AVISO LEGAL -->
     <style>
         .footer-legal {
@@ -66,10 +66,10 @@
         }
     </style>
     <!-- FAVICON Y META -->
-    <link rel="apple-touch-icon" sizes="180x180" href="/img/logos/apple-touch-icon.png?v=20261204-android1">
-    <link rel="icon" type="image/png" sizes="32x32" href="/img/logos/favicon-32x32.png?v=20261204-android1">
-    <link rel="icon" type="image/png" sizes="16x16" href="/img/logos/favicon-16x16.png?v=20261204-android1">
-    <link rel="manifest" href="/img/logos/site.webmanifest?v=20261204-android1">
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/logos/apple-touch-icon.png?v=20261204-android2">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/logos/favicon-32x32.png?v=20261204-android2">
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/logos/favicon-16x16.png?v=20261204-android2">
+    <link rel="manifest" href="/img/logos/site.webmanifest?v=20261204-android2">
     <meta name="theme-color" content="#234f9e">
     <meta name="description"
         content="Consulta rutas y horarios referenciales de transporte interprovincial. Piloto con salidas desde Riobamba; confirma la programación con el terminal o el operador.">
@@ -77,8 +77,8 @@
         content="horarios buses Ecuador, rutas buses Ecuador, terminal terrestre Quito, Guayaquil buses, cooperativas de transporte Ecuador">
     <link rel="canonical" href="https://busvas.com/">
     <meta name="robots" content="index, follow">
-    <link rel="stylesheet" href="styles/features/mapa.css?v=20261204-android1">
-    <link rel="stylesheet" href="styles/pages/taxivas.css?v=20261204-android1">
+    <link rel="stylesheet" href="styles/features/mapa.css?v=20261204-android2">
+    <link rel="stylesheet" href="styles/pages/taxivas.css?v=20261204-android2">
     <meta http-equiv="Permissions-Policy" content="accelerometer=(self)">
     <script type="application/ld+json">
     {
@@ -487,16 +487,16 @@
     </button>
 
     <!-- SCRIPTS: ORDEN CORRECTO -->
-    <script defer src="js/core/auxiliar.js?v=20261204-android1"></script>
-    <script defer src="js/core/feature-loader.js?v=20261204-android1"></script>
-    <script defer src="script.js?v=20261204-android1"></script>
-    <script defer src="js/features/panico.js?v=20261204-android1"></script>
-    <script defer src="js/features/share.js?v=20261204-android1"></script>
-    <script defer src="js/layout/header.js?v=20261204-android1"></script>
-    <script defer src="js/features/modif.js?v=20261204-android1"></script>
+    <script defer src="js/core/auxiliar.js?v=20261204-android2"></script>
+    <script defer src="js/core/feature-loader.js?v=20261204-android2"></script>
+    <script defer src="script.js?v=20261204-android2"></script>
+    <script defer src="js/features/panico.js?v=20261204-android2"></script>
+    <script defer src="js/features/share.js?v=20261204-android2"></script>
+    <script defer src="js/layout/header.js?v=20261204-android2"></script>
+    <script defer src="js/features/modif.js?v=20261204-android2"></script>
     <!-- Eliminado bloque window.__registerImpl('selectProvince', ...) para evitar conflicto con script.js -->
-    <script defer src="js/features/pwa-install.js?v=20261204-android1"></script>
-    <script defer src="js/features/cookie-consent.js?v=20261204-android1"></script>
+    <script defer src="js/features/pwa-install.js?v=20261204-android2"></script>
+    <script defer src="js/features/cookie-consent.js?v=20261204-android2"></script>
 
     <script>
     document.addEventListener('click', function(e) {

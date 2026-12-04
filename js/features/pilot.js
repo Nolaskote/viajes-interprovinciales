@@ -127,9 +127,13 @@
         if(event.detail.level==='terminal')params.set('terminal',window.appData.currentTerminal.id);
         const hash='#territorio?'+params;if(location.hash!==hash)history.pushState({busvas:'territorio'},'',hash);
     });
-    function enhanceCardKeys(){document.querySelectorAll('#province-grid .card,#terminal-grid .card').forEach(card=>{if(!card.hasAttribute('tabindex')){card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',card.textContent.trim());}});}
+    function enhanceCardKeys(){
+        document.body.classList.toggle('busvas-home-view',Boolean(document.querySelector('#home-section.active-section')));
+        document.querySelectorAll('#province-grid .card,#terminal-grid .card').forEach(card=>{if(!card.hasAttribute('tabindex')){card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',card.textContent.trim());}});
+    }
     document.addEventListener('keydown',event=>{if(event.target.matches('#province-grid .card,#terminal-grid .card')&&['Enter',' '].includes(event.key)){event.preventDefault();event.target.click();}});
     new MutationObserver(()=>{if(!host().classList.contains('active-section'))document.body.classList.remove('busvas-query-view');enhanceCardKeys();}).observe(document.querySelector('main'),{attributes:true,childList:true,subtree:true,attributeFilter:['class']});
+    enhanceCardKeys();
     window.BusvasPilot={search,restore,sourceBlock};
     window.addEventListener('busvas:ready',()=>{ if(location.hash.startsWith('#consulta?')||location.hash.startsWith('#territorio?'))restore(); });
 })();
