@@ -2,7 +2,7 @@ const BASE=process.env.BASE_URL||'http://127.0.0.1:8767';
 const fs=require('fs');const path=require('path');
 const {chromium}=require('playwright');
 (async()=>{fs.mkdirSync(require('path').join(__dirname,'artifacts/captures'),{recursive:true});
- const b=await chromium.launch({channel:'msedge',headless:true});
+ const b=await chromium.launch(require('./browser-options.cjs'));
  const context=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,locale:'es-EC',timezoneId:'America/Guayaquil',serviceWorkers:'block'});
  const page=await context.newPage();let errors=[];page.on('pageerror',e=>errors.push(String(e)));
  await page.route(/googletagmanager|googlesyndication|google-analytics|doubleclick/,r=>r.abort());
@@ -34,3 +34,4 @@ const {chromium}=require('playwright');
   fs.writeFileSync(path.join(__dirname,'artifacts/browser_test.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));
  }finally{await b.close()}
 })().catch(e=>{console.error(e);process.exit(1)});
+

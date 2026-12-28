@@ -26,3 +26,4 @@ const unknown = R.provenanceFor(provenance,'horario_sin_contraste');
 assert.equal(unknown.externalCheckedAt,null);
 assert.equal(unknown.source.type,'registro_autor');
 console.log(JSON.stringify({passed: true, routes: rows.length, riobambaQuitoAlternatives: normal.rows.length, santoDomingoRiobamba: R.search(rows, 'Santo Domingo', 'Riobamba').rows.length, checks: ['origen y provincia explícitos', 'mayúsculas y tildes', 'sinónimo', 'sin coincidencias', 'entrada vacía', 'salida pasada al día siguiente', 'sin horario']}, null, 2));
+

@@ -41,7 +41,9 @@
         const item = R.provenanceFor(evidence,R.routeKey(row.terminalId,row.cooperativeId,row.destination,time));
         const source = item?.source || { label: 'Registro de horarios de Busvas', url: '/data/data.json', type:'registro_autor' };
         const href = safeUrl(source.url), confirm = safeUrl(item?.confirmationUrl) || contact(row);
-        return `<div class="pilot-source"><p><strong>Fuente:</strong> ${href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(source.label)}</a>` : esc(source.label)}</p>
+        const labels = {inactive:'Servicio marcado inactivo en la fuente; confirme antes de viajar',documentary_match:'Coincidencia documental; confirme la operación',not_located:'Hora no localizada en la fuente consultada',evidence_not_attached:'Sin evidencia externa adjunta a esta salida',old_source:'Fuente antigua; requiere confirmación'};
+        const status = item?.evidenceStatus || 'evidence_not_attached';
+        return `<div class="pilot-source"><p class="pilot-evidence-status"><strong>Estado del dato:</strong> ${esc(labels[status] || labels.evidence_not_attached)}</p><p><strong>Fuente:</strong> ${href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(source.type === 'registro_autor' ? 'Investigación de horarios del autor' : 'Fuente enlazada del operador')}</a>` : esc(source.type === 'registro_autor' ? 'Investigación de horarios del autor' : 'Fuente enlazada del operador')}</p>
             <p><strong>Canal:</strong> ${esc(source.type === 'oficial_web' ? 'web oficial' : source.type === 'terminal' ? 'terminal' : source.type === 'usuario' ? 'aporte de usuario' : source.type === 'portal_externo' ? 'portal externo' : 'registro del autor')}</p>
             <p><strong>Última comprobación externa:</strong> ${esc(item?.externalCheckedAt || 'Sin registrar')}</p>
             <p><strong>Revisión del registro:</strong> ${esc(item?.recordCheckedAt || 'Sin registrar')}</p>
@@ -50,7 +52,8 @@
             <a class="pilot-correction" href="mailto:busvasvos@gmail.com?subject=Actualización%20de%20horario%20Busvas">Aportar una actualización</a></div>`;
     }
     function card(row, index) {
-        const next = R.nextDeparture(row.times);
+        const activeTimes = row.times.filter(t => R.provenanceFor(evidence,R.routeKey(row.terminalId,row.cooperativeId,row.destination,t)).evidenceStatus !== 'inactive');
+        const next = R.nextDeparture(activeTimes);
         return `<article class="pilot-route-card" data-row="${index}"><h3>${esc(row.cooperative)}</h3><p><strong>Terminal de salida:</strong> ${esc(row.terminal)}</p><p><strong>Trayecto publicado:</strong> ${esc(row.destination)}</p>
             <p class="pilot-reference">Horario referencial — confirme en el terminal</p>
             ${next ? `<p class="pilot-next">Próxima salida: <strong>${esc(next.time)}</strong> ${next.tomorrow ? '(mañana)' : '(hoy)'}</p><label for="pilot-time-${index}">Salida que desea consultar</label><select id="pilot-time-${index}" data-pilot-time="${index}">${row.times.map(t => `<option ${t === next.time ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>` : '<p class="pilot-missing">Trayecto sin horas registradas. Consulte el canal oficial.</p>'}
@@ -73,7 +76,7 @@
             const result = R.search(rows,current.origin,current.destination); displayed = result.rows;
             if (!displayed.length) { state('empty','No encontramos esa ruta','No hay coincidencias. Revise los nombres o explore los terminales disponibles.'); return; }
             const clock = new Intl.DateTimeFormat('es-EC',{timeZone:'America/Guayaquil',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date());
-            display(heading('Alternativas de viaje') + `<p class="pilot-timing">Hora de referencia: ${clock}, Ecuador continental (UTC−5). Programación diaria, incluidos fines de semana y feriados. Las horas pasadas se consideran para el día siguiente.</p><div class="pilot-grid">${displayed.map(card).join('')}</div><p class="pilot-feedback" role="status" aria-live="polite"></p>`, 'results');
+            display(heading('Alternativas de viaje') + `<p class="pilot-timing">Hora de referencia: ${clock}, Ecuador continental (UTC−5). Programación referencial repetida cada día. Las horas pasadas se calculan para mañana; este cálculo no confirma que el servicio opere. Confirme fines de semana y feriados con el operador.</p><div class="pilot-grid">${displayed.map(card).join('')}</div><p class="pilot-feedback" role="status" aria-live="polite"></p>`, 'results');
             try { const recents = JSON.parse(localStorage.getItem('busvas_pilot_recent_v1') || '[]'); localStorage.setItem('busvas_pilot_recent_v1',JSON.stringify([current,...recents.filter(x=>x.origin!==current.origin||x.destination!==current.destination)].slice(0,8))); } catch {}
         } catch (err) {
             if (id !== requestId) return;
@@ -134,6 +137,8 @@
     document.addEventListener('keydown',event=>{if(event.target.matches('#province-grid .card,#terminal-grid .card')&&['Enter',' '].includes(event.key)){event.preventDefault();event.target.click();}});
     new MutationObserver(()=>{if(!host().classList.contains('active-section'))document.body.classList.remove('busvas-query-view');enhanceCardKeys();}).observe(document.querySelector('main'),{attributes:true,childList:true,subtree:true,attributeFilter:['class']});
     enhanceCardKeys();
+    if (location.hash.startsWith('#consulta?')) load().catch(() => {});
     window.BusvasPilot={search,restore,sourceBlock};
     window.addEventListener('busvas:ready',()=>{ if(location.hash.startsWith('#consulta?')||location.hash.startsWith('#territorio?'))restore(); });
 })();
+

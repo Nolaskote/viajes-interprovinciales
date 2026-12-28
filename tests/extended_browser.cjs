@@ -2,13 +2,13 @@ const BASE=process.env.BASE_URL||'http://127.0.0.1:8767';
 const fs=require('fs'),path=require('path'),assert=require('node:assert/strict');
 const{chromium}=require('playwright');
 (async()=>{fs.mkdirSync(require('path').join(__dirname,'artifacts/captures'),{recursive:true});
- const browser=await chromium.launch({channel:'msedge',headless:true});const report={date:new Date().toISOString(),browser:browser.version(),device:'escritorio con viewport móvil simulado',checks:{},errors:[]};
+ const browser=await chromium.launch(require('./browser-options.cjs'));const report={date:new Date().toISOString(),browser:browser.version(),device:'escritorio con viewport móvil simulado',checks:{},errors:[]};
  const out=path.join(__dirname,'artifacts/captures');
  const ctx=await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,locale:'es-EC',timezoneId:'America/Guayaquil',permissions:['clipboard-read','clipboard-write'],serviceWorkers:'block',reducedMotion:'reduce'});
  await ctx.route(/googletagmanager|googlesyndication|google-analytics|doubleclick/,r=>r.abort());
  await ctx.addInitScript(()=>{Object.defineProperty(navigator,'share',{value:undefined,configurable:true});localStorage.setItem('busvas_pwa_dismissed',String(Date.now()));});report.sharePath='fallback de portapapeles; selector nativo fuera de la automatización';
  const page=await ctx.newPage();page.on('pageerror',e=>report.errors.push(String(e)));
- const shot=async name=>{await page.addStyleTag({content:'.ads-container img,.vlog-card img,.viajero-card img,.pilot-route-card h3,.cooperative-name,.coop-logo{filter:blur(7px)!important}'});await page.screenshot({path:path.join(out,name+'.png'),fullPage:true,animations:'disabled'});if(name==='estado_sin_resultados')await page.locator('#pilot-results-section').screenshot({path:path.join(out,'componente_sin_resultados.png')});};
+ const shot=async name=>{await page.addStyleTag({content:'.ads-container img,.vlog-card img,.viajero-card img{filter:blur(7px)!important}'});await page.screenshot({path:path.join(out,name+'.png'),fullPage:true,animations:'disabled'});if(name==='estado_sin_resultados')await page.locator('#pilot-results-section').screenshot({path:path.join(out,'componente_sin_resultados.png')});};
  try{
   await page.goto(BASE+'/',{waitUntil:'domcontentloaded'});await page.locator('#province-grid .card').first().waitFor();
   if(await page.locator('#cookie-reject-btn').isVisible())await page.locator('#cookie-reject-btn').click();
@@ -56,3 +56,5 @@ const{chromium}=require('playwright');
  }finally{fs.writeFileSync(path.join(__dirname,'artifacts/extended_browser.json'),JSON.stringify(report,null,2));await browser.close();}
  console.log(JSON.stringify(report,null,2));
 })().catch(e=>{console.error(e);process.exit(1)});
+
+

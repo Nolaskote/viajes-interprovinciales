@@ -11,7 +11,8 @@
     "audit:mobile": "node tests/lighthouse.mjs",
     "test:public": "node tests/public_smoke.cjs",
     "test:pwa-overlap": "node tests/pwa_overlap.test.cjs",
-    "test:route-restore": "node tests/route_restore.test.cjs"
+    "test:route-restore": "node tests/route_restore.test.cjs",
+    "test:startup": "node tests/startup.test.cjs"
   },
   "devDependencies": {
     "playwright": "1.62.1",

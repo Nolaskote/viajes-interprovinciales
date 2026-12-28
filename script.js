@@ -159,6 +159,7 @@ window.renderRoutes = renderRoutes;
 
 
     function ensureAdsenseScriptLoaded(onReady) {
+        if (localStorage.getItem('busvas_cookie_consent') !== 'accepted' || document.body.classList.contains('busvas-query-view')) return;
         const scriptId = 'adsense-script-global';
         const existing = document.getElementById(scriptId)
             || document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]');
@@ -274,6 +275,7 @@ window.renderRoutes = renderRoutes;
     }
 
     function ensureAdsenseGlobal() {
+        if (localStorage.getItem('busvas_cookie_consent') !== 'accepted') return;
         const slot = document.getElementById('adsense-global-slot');
         const shouldShow = shouldShowAdsenseForSection();
         setAdsenseZoneVisibility(shouldShow);
@@ -294,6 +296,7 @@ window.renderRoutes = renderRoutes;
         window.adsenseGlobalInjected = true;
     }
 
+    window.addEventListener('busvas:cookie-consent', () => updateAdsenseForSection());
     function updateAdsenseForSection() {
         const shouldShow = shouldShowAdsenseForSection();
         setAdsenseZoneVisibility(shouldShow);
@@ -761,7 +764,7 @@ window.renderRoutes = renderRoutes;
             // Prioridad: data.json > coop.json > vacío
             const mergedCoop = Object.assign({}, coopGeneral, coop);
             const logoId = coop.id || 'default';
-            const logoSrc = getVersionedLocalUrl(`/img/coop/${logoId}.png`);
+            const logoSrc = getVersionedLocalUrl('/img/coop/default.png');
             const coopFallbackSrc = getVersionedLocalUrl('/img/coop/default.png');
             const verificadoHTML = '<span class="route-reference-label">Horario referencial — confirme en el terminal</span>';
             const hasUbicacion = mergedCoop.ubicacion && mergedCoop.ubicacion.trim() !== '';
@@ -1839,17 +1842,23 @@ window.renderRoutes = renderRoutes;
     }
 
     function schedulePostRenderStartup() {
+        if (location.hash.startsWith('#consulta?')) {
+            document.addEventListener('click', () => {
+                if (!location.hash.startsWith('#consulta?')) schedulePostRenderStartup();
+            }, {once: true});
+            return;
+        }
         const startSecondaryWork = () => {
             loadFullData().catch(() => { });
             loadCooperativeData().catch(() => { });
             loadUrbanoData().catch(() => { });
 
             if (typeof window.preloadBusvasFeatures === 'function') {
-                window.preloadBusvasFeatures(['search', 'favorites', 'map', 'urbano', 'sidebarVlog']);
+                if (!location.hash.startsWith('#consulta?')) window.preloadBusvasFeatures(['search', 'favorites']);
             }
 
             runWhenBrowserIdle(async () => {
-                try { preloadStaticGeoImages(4); } catch (e) { }
+                try { if (!location.hash.startsWith('#consulta?')) preloadStaticGeoImages(2); } catch (e) { }
 
                 await ensureAdsFeatureReady();
                 scheduleAdsRender();
@@ -2063,3 +2072,5 @@ if (document.readyState === 'loading') {
         // ========== ADS ESTÁTICOS EN SPA ==========
 
         // El vlog lateral y el mapa SVG se cargan ahora por módulos dedicados.
+
+

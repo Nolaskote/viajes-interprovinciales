@@ -5,7 +5,7 @@ const REPO=path.resolve(__dirname,'..');
 const out=path.join(__dirname,'artifacts/public');fs.mkdirSync(out,{recursive:true});
 (async()=>{
  const report={url:BASE,date:new Date().toISOString(),method:'Playwright con Edge de escritorio y viewport móvil; no sustituye Android real',sourceCommit:process.env.SOURCE_COMMIT||null,http:[],checks:{},errors:[]};
- const browser=await chromium.launch({channel:'msedge',headless:true});
+ const browser=await chromium.launch(require('./browser-options.cjs'));
  try{
   const context=await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,locale:'es-EC',timezoneId:'America/Guayaquil',serviceWorkers:'block'});
   await context.route(/googletagmanager|googlesyndication|google-analytics|doubleclick/,r=>r.abort());
@@ -31,3 +31,4 @@ const out=path.join(__dirname,'artifacts/public');fs.mkdirSync(out,{recursive:tr
  }catch(e){report.passed=false;report.failure=String(e);process.exitCode=1;}
  finally{await browser.close();fs.writeFileSync(path.join(out,'public_smoke.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));}
 })();
+

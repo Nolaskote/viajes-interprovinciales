@@ -39,6 +39,7 @@
   }
 
   function loadThirdParty() {
+    if (localStorage.getItem('busvas_cookie_consent') !== 'accepted') return Promise.resolve();
     if (state.started) {
       return Promise.resolve();
     }
@@ -94,6 +95,9 @@
 
   window.loadBusvasThirdParty = loadThirdParty;
 
-  scheduleDeferredLoad();
-  bindInteractionTriggers();
+  // Only explicit optional-cookie consent enables analytics.
+  window.addEventListener('busvas:cookie-consent', function () {
+    if (localStorage.getItem('busvas_cookie_consent') === 'accepted') scheduleDeferredLoad();
+  });
+  if (localStorage.getItem('busvas_cookie_consent') === 'accepted') scheduleDeferredLoad();
 })();
