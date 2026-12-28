@@ -1,0 +1,265 @@
+key,operator,destination,time,evidence_status,source,url,external_checked_at,record_checked_at
+t-riobamba|c-riobamba|santo domingo|03:20,Cooperativa 36,Santo Domingo,03:20,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|santo domingo|04:00,Cooperativa 36,Santo Domingo,04:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|santo domingo|05:50,Cooperativa 36,Santo Domingo,05:50,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|santo domingo|06:50,Cooperativa 36,Santo Domingo,06:50,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|santo domingo|07:45,Cooperativa 36,Santo Domingo,07:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|santo domingo|08:45,Cooperativa 36,Santo Domingo,08:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|santo domingo|10:50,Cooperativa 36,Santo Domingo,10:50,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|santo domingo|12:20,Cooperativa 36,Santo Domingo,12:20,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|santo domingo|13:20,Cooperativa 36,Santo Domingo,13:20,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|santo domingo|14:20,Cooperativa 36,Santo Domingo,14:20,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|santo domingo|15:50,Cooperativa 36,Santo Domingo,15:50,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|santo domingo|17:50,Cooperativa 36,Santo Domingo,17:50,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|quito|03:45,Cooperativa 36,Quito,03:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|quito|04:45,Cooperativa 36,Quito,04:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|quito|06:15,Cooperativa 36,Quito,06:15,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|quito|10:30,Cooperativa 36,Quito,10:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|quito|11:15,Cooperativa 36,Quito,11:15,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|quito|13:45,Cooperativa 36,Quito,13:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|quito|16:00,Cooperativa 36,Quito,16:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|quito|16:45,Cooperativa 36,Quito,16:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|quito|21:30,Cooperativa 36,Quito,21:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|guayaquil|01:00,Cooperativa 36,Guayaquil,01:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|guayaquil|06:00,Cooperativa 36,Guayaquil,06:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|guayaquil|09:00,Cooperativa 36,Guayaquil,09:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|guayaquil|15:00,Cooperativa 36,Guayaquil,15:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|puyo|09:00,Cooperativa 36,Puyo,09:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|puyo|14:30,Cooperativa 36,Puyo,14:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|puyo|18:00,Cooperativa 36,Puyo,18:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|puyo tena|04:00,Cooperativa 36,Puyo - Tena,04:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|puyo tena|05:00,Cooperativa 36,Puyo - Tena,05:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|puyo tena|08:00,Cooperativa 36,Puyo - Tena,08:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|puyo tena|10:00,Cooperativa 36,Puyo - Tena,10:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|puyo tena|12:00,Cooperativa 36,Puyo - Tena,12:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|puyo tena|15:00,Cooperativa 36,Puyo - Tena,15:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|macas|02:00,Cooperativa 36,Macas,02:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|macas|05:00,Cooperativa 36,Macas,05:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|macas|07:00,Cooperativa 36,Macas,07:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|macas|10:00,Cooperativa 36,Macas,10:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|macas|13:00,Cooperativa 36,Macas,13:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|macas|14:15,Cooperativa 36,Macas,14:15,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|macas|16:00,Cooperativa 36,Macas,16:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|macas|17:30,Cooperativa 36,Macas,17:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|macas|19:00,Cooperativa 36,Macas,19:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|gualaquiza zamora|19:00,Cooperativa 36,Gualaquiza - Zamora,19:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|gualaquiza zamora|20:45,Cooperativa 36,Gualaquiza - Zamora,20:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|banos|05:40,Cooperativa 36,Baños,05:40,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|banos|07:20,Cooperativa 36,Baños,07:20,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|banos|10:40,Cooperativa 36,Baños,10:40,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|banos|12:20,Cooperativa 36,Baños,12:20,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|banos|15:40,Cooperativa 36,Baños,15:40,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|banos|17:20,Cooperativa 36,Baños,17:20,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-riobamba|banos|18:20,Cooperativa 36,Baños,18:20,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-chimborazo|quito|03:15,Cooperativa 13,Quito,03:15,inactive,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|05:30,Cooperativa 13,Quito,05:30,documentary_match,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|06:30,Cooperativa 13,Quito,06:30,inactive,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|06:45,Cooperativa 13,Quito,06:45,documentary_match,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|09:15,Cooperativa 13,Quito,09:15,inactive,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|09:30,Cooperativa 13,Quito,09:30,documentary_match,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|10:45,Cooperativa 13,Quito,10:45,documentary_match,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|11:00,Cooperativa 13,Quito,11:00,inactive,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|12:00,Cooperativa 13,Quito,12:00,documentary_match,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|12:30,Cooperativa 13,Quito,12:30,documentary_match,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|13:15,Cooperativa 13,Quito,13:15,inactive,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|14:00,Cooperativa 13,Quito,14:00,documentary_match,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|15:15,Cooperativa 13,Quito,15:15,inactive,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|17:00,Cooperativa 13,Quito,17:00,documentary_match,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|17:30,Cooperativa 13,Quito,17:30,inactive,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|quito|19:00,Cooperativa 13,Quito,19:00,inactive,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|guayaquil|05:30,Cooperativa 13,Guayaquil,05:30,documentary_match,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|guayaquil|10:00,Cooperativa 13,Guayaquil,10:00,documentary_match,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|guayaquil|12:00,Cooperativa 13,Guayaquil,12:00,documentary_match,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|guayaquil|14:30,Cooperativa 13,Guayaquil,14:30,documentary_match,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|guayaquil|17:30,Cooperativa 13,Guayaquil,17:30,inactive,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-chimborazo|guayaquil|18:30,Cooperativa 13,Guayaquil,18:30,inactive,Transportes Chimborazo: turnos (incluye avisos COVID-19),https://cooperativachimborazo.com/turnos/,2026-12-03,2026-12-03
+t-riobamba|c-bolivar|guaranda|05:00,Cooperativa 10,Guaranda,05:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-bolivar|guaranda|05:45,Cooperativa 10,Guaranda,05:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-bolivar|guaranda|08:30,Cooperativa 10,Guaranda,08:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-bolivar|guaranda|11:00,Cooperativa 10,Guaranda,11:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-bolivar|guaranda|13:10,Cooperativa 10,Guaranda,13:10,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-bolivar|guaranda|14:00,Cooperativa 10,Guaranda,14:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-bolivar|guaranda|15:00,Cooperativa 10,Guaranda,15:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-bolivar|guaranda|17:00,Cooperativa 10,Guaranda,17:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-10-noviembre|guaranda san miguel|07:30,Cooperativa 01,Guaranda - San Miguel,07:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-10-noviembre|guaranda san miguel|10:30,Cooperativa 01,Guaranda - San Miguel,10:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-10-noviembre|guaranda san miguel|16:00,Cooperativa 01,Guaranda - San Miguel,16:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-10-noviembre|guaranda san miguel|20:00,Cooperativa 01,Guaranda - San Miguel,20:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-10-noviembre|guaranda san miguel chillanes|10:30,Cooperativa 01,Guaranda - San Miguel - Chillanes,10:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-sangay|latacunga|05:10,Cooperativa 41,Latacunga,05:10,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-sangay|latacunga|07:40,Cooperativa 41,Latacunga,07:40,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-sangay|latacunga|11:40,Cooperativa 41,Latacunga,11:40,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-sangay|latacunga|13:40,Cooperativa 41,Latacunga,13:40,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-sangay|latacunga|15:40,Cooperativa 41,Latacunga,15:40,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-sangay|latacunga|17:40,Cooperativa 41,Latacunga,17:40,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-sangay|latacunga|18:40,Cooperativa 41,Latacunga,18:40,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-vencedores|quito quitumbe carcelen|03:00,Cooperativa 50,Quito-Quitumbe-Carcelén,03:00,documentary_match,Trans Vencedores: turnos desde Riobamba,https://transvencedores.com.ec/destinos/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-vencedores|quito quitumbe carcelen|05:15,Cooperativa 50,Quito-Quitumbe-Carcelén,05:15,documentary_match,Trans Vencedores: turnos desde Riobamba,https://transvencedores.com.ec/destinos/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-vencedores|quito quitumbe carcelen|08:15,Cooperativa 50,Quito-Quitumbe-Carcelén,08:15,documentary_match,Trans Vencedores: turnos desde Riobamba,https://transvencedores.com.ec/destinos/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-vencedores|quito quitumbe carcelen|14:45,Cooperativa 50,Quito-Quitumbe-Carcelén,14:45,documentary_match,Trans Vencedores: turnos desde Riobamba,https://transvencedores.com.ec/destinos/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-vencedores|quito quitumbe carcelen|16:30,Cooperativa 50,Quito-Quitumbe-Carcelén,16:30,documentary_match,Trans Vencedores: turnos desde Riobamba,https://transvencedores.com.ec/destinos/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-vencedores|quito quitumbe carcelen|18:30,Cooperativa 50,Quito-Quitumbe-Carcelén,18:30,documentary_match,Trans Vencedores: turnos desde Riobamba,https://transvencedores.com.ec/destinos/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-vencedores|quito quitumbe carcelen|21:00,Cooperativa 50,Quito-Quitumbe-Carcelén,21:00,documentary_match,Trans Vencedores: turnos desde Riobamba,https://transvencedores.com.ec/destinos/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-vencedores|quito ibarra tulcan|10:15,Cooperativa 50,Quito-Ibarra-Tulcán,10:15,documentary_match,Trans Vencedores: turnos desde Riobamba,https://transvencedores.com.ec/destinos/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-vencedores|quito ibarra tulcan|12:45,Cooperativa 50,Quito-Ibarra-Tulcán,12:45,documentary_match,Trans Vencedores: turnos desde Riobamba,https://transvencedores.com.ec/destinos/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-vencedores|quito ibarra tulcan|22:30,Cooperativa 50,Quito-Ibarra-Tulcán,22:30,not_located,Trans Vencedores: turnos desde Riobamba,https://transvencedores.com.ec/destinos/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-vencedores|quito ibarra tulcan|23:30,Cooperativa 50,Quito-Ibarra-Tulcán,23:30,not_located,Trans Vencedores: turnos desde Riobamba,https://transvencedores.com.ec/destinos/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-vencedores|guayaquil portoviejo manta|08:15,Cooperativa 50,Guayaquil-Portoviejo-Manta,08:15,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-vencedores|guayaquil portoviejo manta|22:00,Cooperativa 50,Guayaquil-Portoviejo-Manta,22:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-vencedores|la troncal machala huaquillas|01:30,Cooperativa 50,La Troncal-Machala-Huaquillas,01:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|banos de agua santa|09:20,Cooperativa 47,Baños de agua santa,09:20,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|banos de agua santa|11:20,Cooperativa 47,Baños de agua santa,11:20,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|banos de agua santa|16:20,Cooperativa 47,Baños de agua santa,16:20,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|coca puyo tena loreto|21:00,Cooperativa 47,Coca (Puyo-Tena-Loreto),21:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|coca puyo tena loreto|21:45,Cooperativa 47,Coca (Puyo-Tena-Loreto),21:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|coca puyo tena loreto|00:00,Cooperativa 47,Coca (Puyo-Tena-Loreto),00:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|coca puyo tena loreto|01:00,Cooperativa 47,Coca (Puyo-Tena-Loreto),01:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|lago agrio loreto coca sacha proyecto|23:30,Cooperativa 47,Lago Agrio (Loreto-Coca-Sacha-Proyecto),23:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|lago agrio loreto coca sacha proyecto|04:00,Cooperativa 47,Lago Agrio (Loreto-Coca-Sacha-Proyecto),04:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|shushufindi tena loreto coca sacha|19:45,Cooperativa 47,Shushufindi (Tena-Loreto-Coca-Sacha),19:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|shushufindi tena loreto coca sacha|23:45,Cooperativa 47,Shushufindi (Tena-Loreto-Coca-Sacha),23:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|libertad guayaquil santa elena|20:45,Cooperativa 47,Libertad (Guayaquil-Santa Elena),20:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|libertad guayaquil santa elena|22:45,Cooperativa 47,Libertad (Guayaquil-Santa Elena),22:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|libertad guayaquil santa elena|00:30,Cooperativa 47,Libertad (Guayaquil-Santa Elena),00:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|guayaquil|14:15,Cooperativa 47,Guayaquil,14:15,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|guayaquil|16:30,Cooperativa 47,Guayaquil,16:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|guayaquil|20:45,Cooperativa 47,Guayaquil,20:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|guayaquil|22:45,Cooperativa 47,Guayaquil,22:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|guayaquil|00:30,Cooperativa 47,Guayaquil,00:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|guayaquil|02:00,Cooperativa 47,Guayaquil,02:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|huaquillas el triunfo naranjal machala|23:30,Cooperativa 47,Huaquillas (El Triunfo-Naranjal-Machala),23:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|huaquillas el triunfo naranjal machala|02:30,Cooperativa 47,Huaquillas (El Triunfo-Naranjal-Machala),02:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|huaquillas el triunfo naranjal machala|04:30,Cooperativa 47,Huaquillas (El Triunfo-Naranjal-Machala),04:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-banos|manta guayaquil nobol jipijapa portoviejo|22:45,Cooperativa 47,Manta (Guayaquil-Nobol-Jipijapa-Portoviejo),22:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|00:00,Cooperativa 48,Guayaquil,00:00,not_located,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|02:00,Cooperativa 48,Guayaquil,02:00,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|03:00,Cooperativa 48,Guayaquil,03:00,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|03:30,Cooperativa 48,Guayaquil,03:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|04:30,Cooperativa 48,Guayaquil,04:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|05:00,Cooperativa 48,Guayaquil,05:00,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|06:30,Cooperativa 48,Guayaquil,06:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|07:00,Cooperativa 48,Guayaquil,07:00,not_located,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|07:30,Cooperativa 48,Guayaquil,07:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|08:00,Cooperativa 48,Guayaquil,08:00,not_located,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|08:30,Cooperativa 48,Guayaquil,08:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|09:30,Cooperativa 48,Guayaquil,09:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|10:30,Cooperativa 48,Guayaquil,10:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|11:00,Cooperativa 48,Guayaquil,11:00,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|11:30,Cooperativa 48,Guayaquil,11:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|12:40,Cooperativa 48,Guayaquil,12:40,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|14:00,Cooperativa 48,Guayaquil,14:00,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|15:30,Cooperativa 48,Guayaquil,15:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|16:00,Cooperativa 48,Guayaquil,16:00,not_located,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|16:30,Cooperativa 48,Guayaquil,16:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|17:00,Cooperativa 48,Guayaquil,17:00,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|18:00,Cooperativa 48,Guayaquil,18:00,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|19:20,Cooperativa 48,Guayaquil,19:20,not_located,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|20:30,Cooperativa 48,Guayaquil,20:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|21:30,Cooperativa 48,Guayaquil,21:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|guayaquil|22:30,Cooperativa 48,Guayaquil,22:30,not_located,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|03:30,Cooperativa 48,Quito,03:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|05:00,Cooperativa 48,Quito,05:00,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|07:00,Cooperativa 48,Quito,07:00,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|08:00,Cooperativa 48,Quito,08:00,not_located,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|08:30,Cooperativa 48,Quito,08:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|09:45,Cooperativa 48,Quito,09:45,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|10:00,Cooperativa 48,Quito,10:00,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|11:30,Cooperativa 48,Quito,11:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|11:45,Cooperativa 48,Quito,11:45,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|12:15,Cooperativa 48,Quito,12:15,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|13:00,Cooperativa 48,Quito,13:00,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|14:15,Cooperativa 48,Quito,14:15,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|14:30,Cooperativa 48,Quito,14:30,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|16:15,Cooperativa 48,Quito,16:15,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|17:45,Cooperativa 48,Quito,17:45,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|18:15,Cooperativa 48,Quito,18:15,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|18:45,Cooperativa 48,Quito,18:45,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|19:15,Cooperativa 48,Quito,19:15,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|19:45,Cooperativa 48,Quito,19:45,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|20:15,Cooperativa 48,Quito,20:15,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|quito|22:00,Cooperativa 48,Quito,22:00,documentary_match,Cooperativa Patria: turnos desde Riobamba,https://cooperativapatria.com/riobamba/,2026-12-03,2026-12-03
+t-riobamba|c-transportes-patria|machala|09:45,Cooperativa 48,Machala,09:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|machala|14:15,Cooperativa 48,Machala,14:15,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|cuenca|05:30,Cooperativa 48,Cuenca,05:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|cuenca|07:30,Cooperativa 48,Cuenca,07:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|cuenca|09:30,Cooperativa 48,Cuenca,09:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|cuenca|11:00,Cooperativa 48,Cuenca,11:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|cuenca|13:00,Cooperativa 48,Cuenca,13:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|cuenca|15:30,Cooperativa 48,Cuenca,15:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|cuenca|16:45,Cooperativa 48,Cuenca,16:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|cuenca|19:30,Cooperativa 48,Cuenca,19:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|cuenca|22:00,Cooperativa 48,Cuenca,22:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|babahoyo|06:30,Cooperativa 48,Babahoyo,06:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|huaquillas|21:00,Cooperativa 48,Huaquillas,21:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-transportes-patria|santa elena|23:30,Cooperativa 48,Santa Elena,23:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|01:30,Cooperativa 16,Quito,01:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|02:00,Cooperativa 16,Quito,02:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|02:15,Cooperativa 16,Quito,02:15,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|02:45,Cooperativa 16,Quito,02:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|04:15,Cooperativa 16,Quito,04:15,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|04:30,Cooperativa 16,Quito,04:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|05:45,Cooperativa 16,Quito,05:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|06:00,Cooperativa 16,Quito,06:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|07:30,Cooperativa 16,Quito,07:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|08:45,Cooperativa 16,Quito,08:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|09:00,Cooperativa 16,Quito,09:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|13:30,Cooperativa 16,Quito,13:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|14:50,Cooperativa 16,Quito,14:50,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|15:30,Cooperativa 16,Quito,15:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|15:45,Cooperativa 16,Quito,15:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|17:15,Cooperativa 16,Quito,17:15,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|18:00,Cooperativa 16,Quito,18:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|19:30,Cooperativa 16,Quito,19:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|20:00,Cooperativa 16,Quito,20:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|quito|20:30,Cooperativa 16,Quito,20:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|tena|17:35,Cooperativa 16,Tena,17:35,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|tena|18:45,Cooperativa 16,Tena,18:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|guayaquil|04:00,Cooperativa 16,Guayaquil,04:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|guayaquil|13:00,Cooperativa 16,Guayaquil,13:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|cuenca|05:30,Cooperativa 16,Cuenca,05:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|cuenca|07:30,Cooperativa 16,Cuenca,07:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|cuenca|09:30,Cooperativa 16,Cuenca,09:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|cuenca|11:00,Cooperativa 16,Cuenca,11:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|cuenca|13:00,Cooperativa 16,Cuenca,13:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|cuenca|15:30,Cooperativa 16,Cuenca,15:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|cuenca|16:45,Cooperativa 16,Cuenca,16:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|cuenca|19:30,Cooperativa 16,Cuenca,19:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|cuenca|22:00,Cooperativa 16,Cuenca,22:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|babahoyo|06:30,Cooperativa 16,Babahoyo,06:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|huaquillas|21:00,Cooperativa 16,Huaquillas,21:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-ejecutivo-ecuador|santa elena|23:30,Cooperativa 16,Santa Elena,23:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-cita-express-int|ibarra|08:00,Cooperativa 14,Ibarra,08:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-cita-express-int|ibarra|13:30,Cooperativa 14,Ibarra,13:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-occidentales|esmeraldas|21:00,Cooperativa 30,Esmeraldas,21:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-taca|ibarra|18:30,Cooperativa 43,Ibarra,18:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|05:00,Cooperativa 05,Alausí,05:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|05:40,Cooperativa 05,Alausí,05:40,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|07:00,Cooperativa 05,Alausí,07:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|08:00,Cooperativa 05,Alausí,08:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|08:30,Cooperativa 05,Alausí,08:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|09:00,Cooperativa 05,Alausí,09:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|09:45,Cooperativa 05,Alausí,09:45,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|10:30,Cooperativa 05,Alausí,10:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|11:00,Cooperativa 05,Alausí,11:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|11:30,Cooperativa 05,Alausí,11:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|12:00,Cooperativa 05,Alausí,12:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|12:30,Cooperativa 05,Alausí,12:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|13:30,Cooperativa 05,Alausí,13:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|14:00,Cooperativa 05,Alausí,14:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|14:30,Cooperativa 05,Alausí,14:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|15:20,Cooperativa 05,Alausí,15:20,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|16:05,Cooperativa 05,Alausí,16:05,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|16:30,Cooperativa 05,Alausí,16:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|17:10,Cooperativa 05,Alausí,17:10,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|18:00,Cooperativa 05,Alausí,18:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|19:00,Cooperativa 05,Alausí,19:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|alausi|20:00,Cooperativa 05,Alausí,20:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|huigra|13:00,Cooperativa 05,Huigra,13:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-alausi|huigra|15:00,Cooperativa 05,Huigra,15:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-loja-internacional|shushufindi|17:00,Cooperativa 28,Shushufindi,17:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-loja-internacional|loja|18:30,Cooperativa 28,Loja,18:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-loja-internacional|loja|22:00,Cooperativa 28,Loja,22:00,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-loja-internacional|loja|22:15,Cooperativa 28,Loja,22:15,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-loja-internacional|cariamanga|20:30,Cooperativa 28,Cariamanga,20:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-loja-internacional|yantzaza|21:30,Cooperativa 28,Yantzaza,21:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03
+t-riobamba|c-loja-internacional|zapotillo|22:30,Cooperativa 28,Zapotillo,22:30,evidence_not_attached,Registro de horarios de Busvas,https://busvas.com/data/data.json,,2026-12-03

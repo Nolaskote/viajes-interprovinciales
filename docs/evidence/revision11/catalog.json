@@ -1,0 +1,14 @@
+{
+  "provinces": 23,
+  "terminals": 32,
+  "route_entries": 431,
+  "hour_values": 2097,
+  "unique_departure_keys": 2096,
+  "riobamba_unique_departures": 264,
+  "riobamba_evidence_states": {
+    "evidence_not_attached": 184,
+    "inactive": 10,
+    "documentary_match": 61,
+    "not_located": 9
+  }
+}

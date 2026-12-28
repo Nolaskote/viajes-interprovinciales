@@ -1,0 +1,86 @@
+[
+  {
+    "run": 1,
+    "date": "2026-12-28T02:58:15.192Z",
+    "lighthouseVersion": "13.7.0",
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "formFactor": "mobile",
+    "scores": {
+      "performance": 74,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": 2842.77,
+      "largest-contentful-paint": 5699.078000000001,
+      "total-blocking-time": 76.99999999999909,
+      "cumulative-layout-shift": 0.00009674053955805774,
+      "speed-index": 2842.77
+    }
+  },
+  {
+    "run": 2,
+    "date": "2026-12-28T02:58:29.126Z",
+    "lighthouseVersion": "13.7.0",
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "formFactor": "mobile",
+    "scores": {
+      "performance": 74,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": 2842.0475,
+      "largest-contentful-paint": 5699.2665,
+      "total-blocking-time": 74,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2842.0475
+    }
+  },
+  {
+    "run": 3,
+    "date": "2026-12-28T02:58:43.638Z",
+    "lighthouseVersion": "13.7.0",
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "formFactor": "mobile",
+    "scores": {
+      "performance": 74,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": 2851.3199999999997,
+      "largest-contentful-paint": 5633.647999999998,
+      "total-blocking-time": 83,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2851.3199999999997
+    }
+  }
+]

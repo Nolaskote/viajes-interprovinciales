@@ -1,0 +1,33 @@
+{
+  "commit": "e8b4cbf5bcc2fb6e42e43612cb70885a87caaf54",
+  "software_commit": "e8b4cbf5bcc2fb6e42e43612cb70885a87caaf54",
+  "date": "2026-12-27T22:07:08-05:00",
+  "tag": "tfm11-final-20261228",
+  "url": "https://busvas-piloto-tfm.vercel.app/",
+  "asset_version": "20261228-tfm11",
+  "public_deployment_verified": false,
+  "base_commit": "c9ba238983328bdd8f55151fbaaf779f19212454",
+  "snapshot_resources": {
+    "index.html": "8f05e5dc85622aac8cb36a6ce1723403203a1618450d0b71469f8e09287ba458",
+    "script.js": "f2340cb88e850b791002d3f6e0990263fd087f9b35f8d6f0c965128ee3284013",
+    "js/core/third-party-loader.js": "9e5eb6624b8d414c0b11ac0dccf4316e599f8544638d150a45dda94b50e9bc93",
+    "js/core/route-domain.js": "b1c2c88b3308b1f258fd35ca8a56ea5f3a21e5037ef68f09406715c0482cf485",
+    "js/features/pilot.js": "c8c624e7f55e1f966543875f06495f46ba7b1a888c93a60f72d44d519b6bd277",
+    "data/data.json": "3a45abc675de7beddff299f48fb2a46e32ddfdb9525948b48b10949acdee71e6",
+    "data/coop.json": "13f79aa342d24db5d1f3edd95f616d46883e2d24e50cd2a47d604e069b17d3d3",
+    "data/provenance.json": "4f4217eb524e77f5a1addb93bbb5c7ae037002ed72b9508ac2b82e860d233416",
+    "vendor/fontawesome/busvas-icons.css": "2b5a9de26b178c59ad07ab62710a8cd38ced5221eaa6e8b17d09c5c31304d848"
+  },
+  "measured_tree_note": "The after runs measured the source tree subsequently committed as software_commit. Documentation and evidence commits do not change these resources.",
+  "measurement_date_utc": "2026-12-28",
+  "lighthouse": "13.7.0",
+  "edge": "159.0.4402.78",
+  "axe": "4.14.1",
+  "axe_tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21aa",
+    "wcag22aa"
+  ],
+  "axe_scope": "#pilot-results-section; Riobamba–Quito"
+}

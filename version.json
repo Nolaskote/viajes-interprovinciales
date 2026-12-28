@@ -1,0 +1,8 @@
+{
+  "release": "tfm11-final-20261228",
+  "asset_version": "20261228-tfm11",
+  "software_commit": "e8b4cbf5bcc2fb6e42e43612cb70885a87caaf54",
+  "base_commit": "c9ba238983328bdd8f55151fbaaf779f19212454",
+  "repository": "https://github.com/Nolaskote/viajes-interprovinciales/tree/tfm11-final-20261228",
+  "publication": "GitHub connected to existing Vercel project; production branch codex/tfm11-revision"
+}

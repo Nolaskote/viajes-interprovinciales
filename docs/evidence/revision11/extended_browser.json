@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28T03:12:54.386Z",
+  "browser": "159.0.4402.78",
+  "device": "escritorio con viewport móvil simulado",
+  "checks": {
+    "width": {
+      "viewport": 390,
+      "document": 390
+    },
+    "saved": 1,
+    "shared": "Consulta de horarios referenciales de Riobamba a Quito. Confirme con la cooperativa. http://127.0.0.1:8771/#consulta?origen=Riobamba&destino=Quito",
+    "favoriteShared": "🚌 *Horario encontrado en Busvas*\r\n\r\n🏢 Cooperativa: *Cooperativa 36*\r\n🗺️ Ruta: Riobamba → Quito\r\n⏰ Salida seleccionada: *03:45*\r\n🕐 Todos los horarios: 03:45 · 04:45 · 06:15 · 10:30 · 11:15 · 13:45 · 16:00 · 16:45 · 21:30\r\n\r\nHorario referencial. Confirme la salida con la cooperativa o el terminal.\r\n🔗 http://127.0.0.1:8771/#consulta?origen=Riobamba&destino=Quito",
+    "savedAfterReload": 1,
+    "editFocus": "search-origin",
+    "keyboardNext": "search-dest",
+    "back": "Riobamba → Quito",
+    "axe": {
+      "violations": [],
+      "passes": 17,
+      "incomplete": []
+    },
+    "error": true,
+    "offline": true,
+    "loading": true,
+    "incomplete": true
+  },
+  "errors": [],
+  "sharePath": "fallback de portapapeles; selector nativo fuera de la automatización",
+  "passed": true
+}

@@ -1,8 +1,8 @@
 {
-  "browser": "158.0.4370.45",
+  "browser": "159.0.4402.78",
   "checks": {
-    "keyboardProvince": "http://127.0.0.1:8767/#territorio?provincia=p-chimborazo",
-    "keyboardTerminal": "http://127.0.0.1:8767/#territorio?provincia=p-chimborazo&terminal=t-riobamba",
+    "keyboardProvince": "http://127.0.0.1:8771/#territorio?provincia=p-chimborazo",
+    "keyboardTerminal": "http://127.0.0.1:8771/#territorio?provincia=p-chimborazo&terminal=t-riobamba",
     "contacts": [
       {
         "href": "https://www.facebook.com/TransportesRiobamba/?locale=es_LA",

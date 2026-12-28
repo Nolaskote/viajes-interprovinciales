@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-28T03:09:42.558547+00:00",
+  "software_commit": "e8b4cbf5bcc2fb6e42e43612cb70885a87caaf54",
+  "server": "http://127.0.0.1:8772",
+  "clean_clone": true,
+  "node": "24.22.3",
+  "npm": "11.6.2",
+  "python": "3.12.14",
+  "os": "Windows 11 build 26300",
+  "playwright": "1.62.1",
+  "browser": "Chromium 151.0.7922.34 (Playwright v1234)",
+  "steps": [
+    {
+      "command": "npm test",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run test:browser",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run test:territory",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run test:extended",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run test:startup",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run test:route-restore",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run test:pwa-overlap",
+      "exit_code": 0
+    }
+  ],
+  "passed": true
+}
