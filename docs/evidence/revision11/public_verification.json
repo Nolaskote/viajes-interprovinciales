@@ -1,0 +1,94 @@
+{
+  "url": "https://busvas-piloto-tfm.vercel.app/",
+  "date": "2026-12-28T06:16:17.605903+00:00",
+  "deployment_commit": "f14f1652fcb4fea8362d9f1e22ead44f91e4a27e",
+  "software_commit": "e8b4cbf5bcc2fb6e42e43612cb70885a87caaf54",
+  "verification": "Exact binary comparison against git show of the deployed commit; no working-copy newline assumptions.",
+  "files": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 28687,
+      "sha256": "cb0c9bf8fa512ce662fa37e89e24962c160e60e3dd393d8ded00c9ea60b515b8",
+      "matches_git_blob": true
+    },
+    {
+      "path": "script.js",
+      "status": 200,
+      "bytes": 92393,
+      "sha256": "d16d7cee7181a8c4e1df0afd84162c74e9a6e2f51ac24619e56dbbd2ffe21170",
+      "matches_git_blob": true
+    },
+    {
+      "path": "js/core/route-domain.js",
+      "status": 200,
+      "bytes": 3492,
+      "sha256": "47fbda72dd6e87dbbb4151d8e137137f9049c44bc2e693fccd3f97241286b574",
+      "matches_git_blob": true
+    },
+    {
+      "path": "js/features/pilot.js",
+      "status": 200,
+      "bytes": 14620,
+      "sha256": "3f30cdd807fddb7c20c96d21d3e1a74ea3b2d69863449984e3034e0d8702f186",
+      "matches_git_blob": true
+    },
+    {
+      "path": "data/data.json",
+      "status": 200,
+      "bytes": 55032,
+      "sha256": "3a45abc675de7beddff299f48fb2a46e32ddfdb9525948b48b10949acdee71e6",
+      "matches_git_blob": true
+    },
+    {
+      "path": "data/coop.json",
+      "status": 200,
+      "bytes": 9152,
+      "sha256": "13f79aa342d24db5d1f3edd95f616d46883e2d24e50cd2a47d604e069b17d3d3",
+      "matches_git_blob": true
+    },
+    {
+      "path": "data/provenance.json",
+      "status": 200,
+      "bytes": 20376,
+      "sha256": "4f4217eb524e77f5a1addb93bbb5c7ae037002ed72b9508ac2b82e860d233416",
+      "matches_git_blob": true
+    },
+    {
+      "path": "vendor/fontawesome/busvas-icons.css",
+      "status": 200,
+      "bytes": 2240,
+      "sha256": "81f4f20662f64d0676c5b3e9d5f0369cb3c9f6b23e4bb17b5947c214cd21fccd",
+      "matches_git_blob": true
+    },
+    {
+      "path": "vendor/fontawesome/fa-solid-900-subset.ttf",
+      "status": 200,
+      "bytes": 7448,
+      "sha256": "71da4e45eb23957078b409d6f6b20e12f0335a67c9941e05a452e5af043341b2",
+      "matches_git_blob": true
+    },
+    {
+      "path": "vendor/fontawesome/fa-regular-400-subset.ttf",
+      "status": 200,
+      "bytes": 2640,
+      "sha256": "b899394ae037399bc30de0206b43152c0d9e946cc11cfdb3fa471933a16020ec",
+      "matches_git_blob": true
+    },
+    {
+      "path": "vendor/fontawesome/fa-brands-400-subset.ttf",
+      "status": 200,
+      "bytes": 2048,
+      "sha256": "72636228d7bf9da9bd222085a2668b8f8da163d51d91c2fc6a32f59239ef55cb",
+      "matches_git_blob": true
+    },
+    {
+      "path": "version.json",
+      "status": 200,
+      "bytes": 405,
+      "sha256": "5685596855ffb23d5ad582c3ab8792d262bcf93984690626bb24d6a435bb0528",
+      "matches_git_blob": true
+    }
+  ],
+  "passed": true
+}

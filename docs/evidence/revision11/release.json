@@ -5,18 +5,21 @@
   "tag": "tfm11-final-20261228",
   "url": "https://busvas-piloto-tfm.vercel.app/",
   "asset_version": "20261228-tfm11",
-  "public_deployment_verified": false,
+  "public_deployment_verified": true,
   "base_commit": "c9ba238983328bdd8f55151fbaaf779f19212454",
   "snapshot_resources": {
-    "index.html": "8f05e5dc85622aac8cb36a6ce1723403203a1618450d0b71469f8e09287ba458",
-    "script.js": "f2340cb88e850b791002d3f6e0990263fd087f9b35f8d6f0c965128ee3284013",
-    "js/core/third-party-loader.js": "9e5eb6624b8d414c0b11ac0dccf4316e599f8544638d150a45dda94b50e9bc93",
-    "js/core/route-domain.js": "b1c2c88b3308b1f258fd35ca8a56ea5f3a21e5037ef68f09406715c0482cf485",
-    "js/features/pilot.js": "c8c624e7f55e1f966543875f06495f46ba7b1a888c93a60f72d44d519b6bd277",
+    "index.html": "cb0c9bf8fa512ce662fa37e89e24962c160e60e3dd393d8ded00c9ea60b515b8",
+    "script.js": "d16d7cee7181a8c4e1df0afd84162c74e9a6e2f51ac24619e56dbbd2ffe21170",
+    "js/core/route-domain.js": "47fbda72dd6e87dbbb4151d8e137137f9049c44bc2e693fccd3f97241286b574",
+    "js/features/pilot.js": "3f30cdd807fddb7c20c96d21d3e1a74ea3b2d69863449984e3034e0d8702f186",
     "data/data.json": "3a45abc675de7beddff299f48fb2a46e32ddfdb9525948b48b10949acdee71e6",
     "data/coop.json": "13f79aa342d24db5d1f3edd95f616d46883e2d24e50cd2a47d604e069b17d3d3",
     "data/provenance.json": "4f4217eb524e77f5a1addb93bbb5c7ae037002ed72b9508ac2b82e860d233416",
-    "vendor/fontawesome/busvas-icons.css": "2b5a9de26b178c59ad07ab62710a8cd38ced5221eaa6e8b17d09c5c31304d848"
+    "vendor/fontawesome/busvas-icons.css": "81f4f20662f64d0676c5b3e9d5f0369cb3c9f6b23e4bb17b5947c214cd21fccd",
+    "vendor/fontawesome/fa-solid-900-subset.ttf": "71da4e45eb23957078b409d6f6b20e12f0335a67c9941e05a452e5af043341b2",
+    "vendor/fontawesome/fa-regular-400-subset.ttf": "b899394ae037399bc30de0206b43152c0d9e946cc11cfdb3fa471933a16020ec",
+    "vendor/fontawesome/fa-brands-400-subset.ttf": "72636228d7bf9da9bd222085a2668b8f8da163d51d91c2fc6a32f59239ef55cb",
+    "version.json": "5685596855ffb23d5ad582c3ab8792d262bcf93984690626bb24d6a435bb0528"
   },
   "measured_tree_note": "The after runs measured the source tree subsequently committed as software_commit. Documentation and evidence commits do not change these resources.",
   "measurement_date_utc": "2026-12-28",
@@ -29,5 +32,11 @@
     "wcag21aa",
     "wcag22aa"
   ],
-  "axe_scope": "#pilot-results-section; Riobamba–Quito"
+  "axe_scope": "#pilot-results-section; Riobamba–Quito",
+  "deployment_commit": "f14f1652fcb4fea8362d9f1e22ead44f91e4a27e",
+  "github_connected": true,
+  "production_branch": "codex/tfm11-revision",
+  "public_verified_at": "2026-12-28T06:16:17.605903+00:00",
+  "deployment_dashboard": "https://vercel.com/protactive/busvas-piloto-tfm/8UPnQx3mZqQ7Jp2KQdVw1fbgk3Ms",
+  "resource_hash_basis": "Exact deployed Git blob bytes at deployment_commit, independently fetched from the public URL."
 }

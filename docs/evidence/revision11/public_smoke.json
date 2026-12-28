@@ -1,0 +1,65 @@
+{
+  "url": "https://busvas-piloto-tfm.vercel.app",
+  "date": "2026-12-28T06:16:23.203Z",
+  "method": "Playwright de escritorio y viewport móvil; el navegador se informa por versión y no sustituye Android real",
+  "sourceCommit": "f14f1652fcb4fea8362d9f1e22ead44f91e4a27e",
+  "http": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 28687
+    },
+    {
+      "path": "/js/core/route-domain.js",
+      "status": 200,
+      "bytes": 3492
+    },
+    {
+      "path": "/js/features/pilot.js",
+      "status": 200,
+      "bytes": 14620
+    },
+    {
+      "path": "/data/provenance.json",
+      "status": 200,
+      "bytes": 20376
+    },
+    {
+      "path": "/js/features/search.js",
+      "status": 200,
+      "bytes": 65154
+    },
+    {
+      "path": "/js/features/pwa-install.js",
+      "status": 200,
+      "bytes": 3800
+    },
+    {
+      "path": "/js/features/cookie-consent.js",
+      "status": 200,
+      "bytes": 812
+    },
+    {
+      "path": "/styles/features/pwa-install.css",
+      "status": 200,
+      "bytes": 3192
+    }
+  ],
+  "checks": {
+    "riobambaQuito": 6,
+    "publicQueryURL": "https://busvas-piloto-tfm.vercel.app/#consulta?origen=Riobamba&destino=Quito",
+    "reload": 6,
+    "noWelcomeOverReload": true,
+    "assetVersion": "20261228-tfm11",
+    "width": {
+      "viewport": 390,
+      "document": 390
+    },
+    "santoDomingoVariant": 1,
+    "empty": true,
+    "back": "Sto. Domingo → Riobamba"
+  },
+  "errors": [],
+  "browser": "159.0.4402.78",
+  "passed": true
+}
